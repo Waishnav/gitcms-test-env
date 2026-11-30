@@ -30,7 +30,8 @@
       "label": "Authors",
       "description": "",
       "required": false,
-      "collection": "authors"
+      "collection": "authors",
+      "multiple": true
     },
     {
       "name": "image",
