@@ -1,10 +1,9 @@
 {
-  "label": "Docs",
-  "description": "",
-  "git_path": "/docs/",
-  "file_extension": ".md",
+  "label": "Gitcms qa",
+  "git_path": "/gitcms-qa/",
+  "file_extension": ".mdx",
   "filename_pattern": "",
-  "collection_type": "grouped",
+  "collection_type": "flat",
   "frontmatter_schema": [
     {
       "name": "title",

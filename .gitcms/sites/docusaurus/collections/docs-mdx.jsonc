@@ -1,10 +1,9 @@
 {
-  "label": "MDX docs",
-  "description": "",
+  "label": "Docs mdx",
   "git_path": "/docs-mdx/",
   "file_extension": ".mdx",
   "filename_pattern": "",
-  "collection_type": "grouped",
+  "collection_type": "flat",
   "frontmatter_schema": [
     {
       "name": "title",

@@ -9,7 +9,7 @@
         "references": {
           "write": {
             "mode": "root_relative",
-            "base_path": "/"
+            "base_path": "/img"
           },
           "allow_default_library_fallback": true
         },
@@ -18,7 +18,7 @@
         },
         "driver": "git",
         "storage": {
-          "root_path": "public"
+          "root_path": "static/img"
         }
       }
     ]
@@ -27,7 +27,7 @@
   "frontmatter_format": "yaml",
   "publishing_mode": "editorial_workflow",
   "collections": [
-    "docs",
+    "gitcms-qa",
     "docs-mdx"
   ]
 }
