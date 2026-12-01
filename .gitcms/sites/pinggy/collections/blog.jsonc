@@ -54,7 +54,8 @@
     {
       "name": "og_image",
       "type": "image",
-      "label": "Og image",
+      "label": "OG Image",
+      "description": "",
       "required": false
     },
     {
