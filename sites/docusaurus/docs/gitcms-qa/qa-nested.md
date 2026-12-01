@@ -2,7 +2,7 @@
 title: QA nested lists and links
 ---
 
-Intro paragraph with a [relative link](./anchors.md), an [anchor link](#second-section), an [external link](https://example.com/docs), and a [missing link](./does-not-exist.md).
+Intro paragraph with a [relative link](./anchors.md), an [anchor link](#second-section), an external link, and a [missing link](./does-not-exist.md).
 
 - Alpha
   - Alpha child one
