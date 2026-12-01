@@ -1,5 +1,5 @@
 ---
-title: "Edge Functions on MicroVMs: Why Netlify Left V8 Isolates"
+title: "QA 693-696 Edge Functions on MicroVMs"
 description: "Netlify moved Edge Functions from V8 isolates to Firecracker microVMs and cut median warm latency from 25-40 ms to 5-6 ms. Here is how microVM snapshots, EROFS and rendezvous hashing make that work."
 date: 2026-10-01T13:00:00+05:30
 lastmod: 2026-10-01T13:00:00+05:30
@@ -14,6 +14,8 @@ outputs:
 
 {{< image "edge_functions_isolates_to_microvms/edge_functions_isolates_to_microvms_banner.webp" "Netlify Edge Functions median warm latency: 25-40 ms on isolates against 5-6 ms on microVMs" >}}
 Netlify has moved Edge Functions off V8 isolates and onto Firecracker microVMs, and median warm latency dropped from 25-40 ms to roughly 5-6 ms. That runs against the usual story, where isolates are the fast, light option and virtual machines are the slow, heavy one. The numbers only make sense once you see that the old setup paid for a network hop, and the new one pays for almost nothing.
+
+This post walks through why that works: what an isolate gives you and what it doesn't, what a microVM costs to start, and the three tricks (memory-mapped images, snapshots and sticky routing) that bring that cost down to a few milliseconds. All figures come from {{< link href="https://www.netlify.com/blog/edge-functions-firecracker-microvms/" >}}Netlify's own write-up{{< /link >}} of the change, published on September 29, 2026, plus the Firecracker docs. I have not benchmarked any of it myself.
 
 This post walks through why that works: what an isolate gives you and what it doesn't, what a microVM costs to start, and the three tricks (memory-mapped images, snapshots and sticky routing) that bring that cost down to a few milliseconds. All figures come from {{< link href="https://www.netlify.com/blog/edge-functions-firecracker-microvms/" >}}Netlify's own write-up{{< /link >}} of the change, published on September 29, 2026, plus the Firecracker docs. I have not benchmarked any of it myself.
 
