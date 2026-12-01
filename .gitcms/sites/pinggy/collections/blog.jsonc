@@ -56,7 +56,8 @@
       "type": "image",
       "label": "OG Image",
       "description": "",
-      "required": false
+      "required": false,
+      "isCover": true
     },
     {
       "name": "schemahowto",
