@@ -14,7 +14,8 @@ Intro paragraph with a [relative link](./anchors.md), an [anchor link](#second-s
 
 1. First step
    1. First sub step
-   2. Second sub step
+   2. First sub step
+   3. Second sub step
 2. Second step
 
 ## Second section
