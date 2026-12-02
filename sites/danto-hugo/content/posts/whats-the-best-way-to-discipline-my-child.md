@@ -1,7 +1,7 @@
 ---
 title: What's the Best Way to Discipline My Child?
 description: |
-  Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur sodales ligula in libero. Sed dignissim lacinia nunc. Curabitur tortor. Pellentesque nibh. Aenean quam. In scelerisque sem at dolor. Maecenas mattis convallis tristique.
+  Class aptent taciti sociosqu ad&#x20;
 date: 2023-01-18 15:01:35 +0300
 authors:
   - justin
