@@ -16,7 +16,7 @@
     {
       "key": "danto-hugo",
       "display_name": "Danto Hugo",
-      "website_url": "https://gohugo.io",
+      "website_url": "http://gohugo.io/",
       "root_path": "sites/danto-hugo"
     },
     {
@@ -48,6 +48,18 @@
       "display_name": "Pinggy",
       "website_url": "https://pinggy.io",
       "root_path": "sites/pinggy"
+    },
+    {
+      "key": "starlight",
+      "display_name": "Starlight",
+      "website_url": "https://starlight.astro.build",
+      "root_path": "sites/starlight"
+    },
+    {
+      "key": "eleventy-blog",
+      "display_name": "Eleventy Blog",
+      "website_url": "https://eleventy-blog.example.com",
+      "root_path": "sites/eleventy-blog"
     }
   ]
 }
