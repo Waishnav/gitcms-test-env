@@ -3,7 +3,9 @@
   "git_path": "/content/authors/",
   "file_extension": ".md",
   "filename_pattern": "",
-  "collection_type": "grouped",
+  "collection_type": "flat",
+  "entry_layout": "folder",
+  "entry_file": "_index",
   "frontmatter_schema": [
     {
       "name": "name",
