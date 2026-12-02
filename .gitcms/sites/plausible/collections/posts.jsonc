@@ -1,5 +1,6 @@
 {
   "label": "Posts",
+  "description": "",
   "git_path": "/_posts/",
   "file_extension": ".md",
   "filename_pattern": "",
@@ -27,6 +28,30 @@
       "name": "author",
       "type": "text",
       "label": "Author",
+      "required": false
+    },
+    {
+      "name": "description",
+      "type": "richtext",
+      "label": "Description",
+      "required": false
+    },
+    {
+      "name": "slug",
+      "type": "text",
+      "label": "Slug",
+      "required": false
+    },
+    {
+      "name": "image",
+      "type": "image",
+      "label": "Image",
+      "required": false
+    },
+    {
+      "name": "image-alt",
+      "type": "text",
+      "label": "Image alt",
       "required": false
     }
   ]
