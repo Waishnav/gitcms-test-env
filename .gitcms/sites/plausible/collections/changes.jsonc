@@ -10,6 +10,19 @@
       "type": "title",
       "label": "Title",
       "required": true
+    },
+    {
+      "name": "layout",
+      "type": "text",
+      "label": "Layout",
+      "required": false
+    },
+    {
+      "name": "date",
+      "type": "datetime",
+      "label": "Date",
+      "required": true,
+      "withTime": true
     }
   ]
 }
