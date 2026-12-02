@@ -25,14 +25,12 @@
     },
     {
       "name": "authors",
-      "type": "multiselect",
+      "type": "reference",
       "label": "Authors",
+      "description": "",
       "required": false,
-      "options": [
-        "fred"
-      ],
-      "allowCustom": true,
-      "color": "blue"
+      "collection": "agencies",
+      "multiple": true
     },
     {
       "name": "lang",
