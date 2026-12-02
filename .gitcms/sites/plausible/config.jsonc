@@ -23,7 +23,7 @@
       },
       {
         "key": "repo_media_2",
-        "label": "Repository media",
+        "label": "Media Uploads",
         "references": {
           "write": {
             "mode": "root_relative"
