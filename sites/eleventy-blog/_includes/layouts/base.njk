@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="{{ metadata.language }}">
+  <head>
+    <meta charset="utf-8">
+    <title>{{ title }} · {{ metadata.title }}</title>
+    {% if og %}<meta property="og:image" content="{{ page.url }}{{ og | replace('./', '') }}">{% endif %}
+  </head>
+  <body>
+    <main>{{ content | safe }}</main>
+  </body>
+</html>
