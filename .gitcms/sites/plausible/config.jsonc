@@ -1,7 +1,7 @@
 {
   "version": "1.4",
   "media": {
-    "default_library": "repo_media",
+    "default_library": "repo_media_2",
     "libraries": [
       {
         "key": "repo_media",
