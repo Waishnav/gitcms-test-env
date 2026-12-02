@@ -1,6 +1,6 @@
 ---
-title: Reading log: spring
-description: Short notes on what we read this season.
+title: "Reading log: spring"
+description: "Short notes on what we read this season."
 date: 2026-04-05
 tags:
   - reading

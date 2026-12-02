@@ -1,6 +1,6 @@
 ---
-title: Getting started with static sites
-description: Why a folder of Markdown files can be a whole website.
+title: "Getting started with static sites"
+description: "Why a folder of Markdown files can be a whole website."
 date: 2026-01-08
 tags:
   - basics

@@ -1,6 +1,6 @@
 ---
-title: Planning a small garden
-description: Sun, soil and a simple plan for four raised beds.
+title: "Planning a small garden"
+description: "Sun, soil and a simple plan for four raised beds."
 date: 2026-03-17
 tags:
   - notes

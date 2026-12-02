@@ -1,6 +1,6 @@
 ---
-title: Choosing a colour palette
-description: Three steps to pick colours that work together.
+title: "Choosing a colour palette"
+description: "Three steps to pick colours that work together."
 date: 2026-01-19
 tags:
   - design

@@ -1,6 +1,6 @@
 ---
-title: A week of sourdough
-description: Notes from feeding a starter for seven days.
+title: "A week of sourdough"
+description: "Notes from feeding a starter for seven days."
 date: 2026-02-14
 tags:
   - notes

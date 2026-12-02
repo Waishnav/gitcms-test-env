@@ -1,6 +1,6 @@
 ---
-title: Keyboard shortcuts worth learning
-description: Ten shortcuts that save time every day.
+title: "Keyboard shortcuts worth learning"
+description: "Ten shortcuts that save time every day."
 date: 2026-03-01
 tags:
   - tools

@@ -1,6 +1,6 @@
 ---
-title: What we learned this year
-description: A short look back at a year of posts.
+title: "What we learned this year"
+description: "A short look back at a year of posts."
 date: 2026-06-01
 tags:
   - notes

@@ -1,6 +1,6 @@
 ---
-title: Measuring page speed
-description: A simple way to check how fast a page loads.
+title: "Measuring page speed"
+description: "A simple way to check how fast a page loads."
 date: 2026-04-22
 tags:
   - basics

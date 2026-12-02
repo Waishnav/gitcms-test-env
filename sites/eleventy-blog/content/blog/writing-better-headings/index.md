@@ -1,6 +1,6 @@
 ---
-title: Writing better headings
-description: Headings are signposts: make them say what follows.
+title: "Writing better headings"
+description: "Headings are signposts: make them say what follows."
 date: 2026-02-02
 tags:
   - writing

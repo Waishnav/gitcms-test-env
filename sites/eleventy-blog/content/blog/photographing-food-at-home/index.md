@@ -1,6 +1,6 @@
 ---
-title: Photographing food at home
-description: Window light and a white card are all you need.
+title: "Photographing food at home"
+description: "Window light and a white card are all you need."
 date: 2026-05-09
 tags:
   - design
