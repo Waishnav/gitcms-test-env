@@ -5,7 +5,7 @@
   "filename_pattern": "",
   "collection_type": "flat",
   "entry_layout": "folder",
-  "entry_file": "_index",
+  "section_page": "_index",
   "frontmatter_schema": [
     {
       "name": "name",
