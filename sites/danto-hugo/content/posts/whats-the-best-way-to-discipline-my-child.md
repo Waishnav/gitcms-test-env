@@ -4,6 +4,7 @@ description: Class aptent taciti sociosqu ad litora torquent per conubia nostra,
 date: 2023-01-18 15:01:35 +0300
 authors:
   - livia
+  - kaiya
 image: https://via.placeholder.com/1920x1080
 tags:
   - study
