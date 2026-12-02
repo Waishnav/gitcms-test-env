@@ -38,12 +38,6 @@
       "root_path": "sites/inngest"
     },
     {
-      "key": "opencode",
-      "display_name": "Opencode",
-      "website_url": "https://opencode.ai",
-      "root_path": "sites/opencode"
-    },
-    {
       "key": "pinggy",
       "display_name": "Pinggy",
       "website_url": "https://pinggy.io",
