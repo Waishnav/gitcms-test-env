@@ -20,6 +20,22 @@
         "storage": {
           "root_path": "assets/images"
         }
+      },
+      {
+        "key": "repo_media_2",
+        "label": "Repository media",
+        "references": {
+          "write": {
+            "mode": "root_relative"
+          }
+        },
+        "limits": {
+          "max_file_size_mb": 20
+        },
+        "driver": "git",
+        "storage": {
+          "root_path": "uploads"
+        }
       }
     ]
   },
