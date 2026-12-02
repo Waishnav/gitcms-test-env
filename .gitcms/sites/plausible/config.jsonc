@@ -33,6 +33,7 @@
     "changes"
   ],
   "singletons": [
-    "authors"
+    "authors",
+    "testemonials"
   ]
 }

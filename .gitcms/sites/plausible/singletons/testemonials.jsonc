@@ -1,0 +1,37 @@
+{
+  "label": "Testemonials",
+  "file": "_data/testimonials.yml",
+  "kind": "list",
+  "fields": [
+    {
+      "name": "author_name",
+      "type": "text",
+      "label": "Author name",
+      "required": true
+    },
+    {
+      "name": "author_handle",
+      "type": "text",
+      "label": "Author handle",
+      "required": true
+    },
+    {
+      "name": "author_img",
+      "type": "image",
+      "label": "Author img",
+      "required": true
+    },
+    {
+      "name": "text",
+      "type": "richtext",
+      "label": "Text",
+      "required": true
+    },
+    {
+      "name": "url",
+      "type": "richtext",
+      "label": "Url",
+      "required": true
+    }
+  ]
+}
