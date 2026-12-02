@@ -29,7 +29,8 @@
   "collections": [
     "posts",
     "articles",
-    "jobs"
+    "jobs",
+    "changes"
   ],
   "singletons": [
     "authors"
