@@ -4,7 +4,7 @@
   "file_extension": ".md",
   "filename_pattern": "",
   "collection_type": "grouped",
-  "section_page": "index",
+  "section_page": "_index",
   "frontmatter_schema": [
     {
       "name": "name",
