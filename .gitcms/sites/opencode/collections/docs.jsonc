@@ -1,5 +1,6 @@
 {
   "label": "Docs",
+  "description": "",
   "git_path": "/src/docs/content/",
   "file_extension": ".mdx",
   "filename_pattern": "",
