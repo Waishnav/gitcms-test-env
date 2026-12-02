@@ -54,6 +54,12 @@
       "display_name": "Eleventy Blog",
       "website_url": "https://eleventy-blog.example.com",
       "root_path": "sites/eleventy-blog"
+    },
+    {
+      "key": "opencode",
+      "display_name": "Opencode",
+      "website_url": "https://opencode.ai",
+      "root_path": "sites/opencode"
     }
   ]
 }
