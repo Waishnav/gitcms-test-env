@@ -26,14 +26,12 @@
     },
     {
       "name": "authors",
-      "type": "multiselect",
+      "type": "reference",
       "label": "Authors",
+      "description": "",
       "required": false,
-      "options": [
-        "kaiya"
-      ],
-      "allowCustom": true,
-      "color": "blue"
+      "collection": "authors",
+      "multiple": true
     },
     {
       "name": "image",
