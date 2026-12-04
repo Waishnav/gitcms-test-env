@@ -1,4 +1,0 @@
-{
-  "label": "CTA Box",
-  "source": "{% include cta-box.html\n  headline=\"Ready to leave Google Analytics? Import your stats and keep your history in one place\"\n  link=\"/migrate-from-google-analytics\"\n  link_text=\"Migration guide\"\n  secondary_link=\"/register\"\n  secondary_text=\"Start free trial\"\n%}"
-}
