@@ -1,0 +1,18 @@
+{
+  "dialect": "mdx-jsx",
+  "import": {
+    "from": "./_whats-new-components/ShowcaseGrid.astro",
+    "default": true
+  },
+  "children": {
+    "kind": "none"
+  },
+  "props": [
+    {
+      "name": "items",
+      "label": "Items",
+      "required": true,
+      "type": "text"
+    }
+  ]
+}

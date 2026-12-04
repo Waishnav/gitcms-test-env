@@ -1,0 +1,29 @@
+{
+  "dialect": "mdx-jsx",
+  "import": {
+    "from": "src/shared/Docs/mdx",
+    "name": "Callout"
+  },
+  "childrenRegion": {
+    "region": "body"
+  },
+  "children": {
+    "kind": "markdown"
+  },
+  "props": [
+    {
+      "name": "variant",
+      "label": "Variant",
+      "type": "select",
+      "options": [
+        "warning",
+        "info"
+      ]
+    },
+    {
+      "name": "skipSearchCrawler",
+      "label": "Skip Search Crawler",
+      "type": "boolean"
+    }
+  ]
+}

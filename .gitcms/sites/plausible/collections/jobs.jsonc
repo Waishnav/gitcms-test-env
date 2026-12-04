@@ -1,0 +1,33 @@
+{
+  "label": "Jobs",
+  "git_path": "/jobs/",
+  "file_extension": ".md",
+  "filename_pattern": "",
+  "collection_type": "flat",
+  "frontmatter_schema": [
+    {
+      "name": "title",
+      "type": "title",
+      "label": "Title",
+      "required": true
+    },
+    {
+      "name": "layout",
+      "type": "text",
+      "label": "Layout",
+      "required": true
+    },
+    {
+      "name": "description",
+      "type": "richtext",
+      "label": "Description",
+      "required": true
+    },
+    {
+      "name": "permalink",
+      "type": "text",
+      "label": "Permalink",
+      "required": true
+    }
+  ]
+}

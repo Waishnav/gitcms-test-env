@@ -1,0 +1,14 @@
+{
+  "dialect": "mdx-jsx",
+  "import": {
+    "from": "src/shared/Docs/mdx",
+    "name": "Tip"
+  },
+  "childrenRegion": {
+    "region": "body"
+  },
+  "children": {
+    "kind": "markdown"
+  },
+  "props": []
+}

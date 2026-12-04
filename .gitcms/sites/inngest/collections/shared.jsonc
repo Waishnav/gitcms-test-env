@@ -1,0 +1,55 @@
+{
+  "label": "Shared",
+  "git_path": "/shared/",
+  "file_extension": ".mdx",
+  "filename_pattern": "",
+  "collection_type": "grouped",
+  "frontmatter_schema": [
+    {
+      "name": "title",
+      "type": "title",
+      "label": "Title",
+      "required": false
+    },
+    {
+      "name": "metaTitle",
+      "type": "text",
+      "label": "Meta Title",
+      "required": false
+    },
+    {
+      "name": "subtitle",
+      "type": "richtext",
+      "label": "Subtitle",
+      "required": false
+    },
+    {
+      "name": "pattern",
+      "type": "text",
+      "label": "Pattern",
+      "required": false
+    },
+    {
+      "name": "tags",
+      "type": "multiselect",
+      "label": "Tags",
+      "required": false,
+      "options": [
+        "AI",
+        "Architecture",
+        "Durability",
+        "Evals",
+        "Event Coordination",
+        "Reliability"
+      ],
+      "allowCustom": true,
+      "color": "blue"
+    },
+    {
+      "name": "video",
+      "type": "url",
+      "label": "Video",
+      "required": false
+    }
+  ]
+}

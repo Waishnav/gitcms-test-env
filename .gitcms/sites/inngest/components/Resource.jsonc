@@ -1,0 +1,18 @@
+{
+  "dialect": "mdx-jsx",
+  "import": {
+    "from": "src/shared/Docs/Resources",
+    "name": "Resource"
+  },
+  "children": {
+    "kind": "none"
+  },
+  "props": [
+    {
+      "name": "resource",
+      "label": "Resource",
+      "required": true,
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "dialect": "mdx-jsx",
+  "import": {
+    "from": "src/shared/Docs/mdx",
+    "name": "CardGroup"
+  },
+  "childrenRegion": {
+    "region": "body"
+  },
+  "children": {
+    "kind": "markdown"
+  },
+  "props": [
+    {
+      "name": "cols",
+      "label": "Cols",
+      "type": "number"
+    }
+  ]
+}
