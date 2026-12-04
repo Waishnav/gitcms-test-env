@@ -1,0 +1,14 @@
+{
+  "dialect": "mdx-jsx",
+  "import": {
+    "from": "shared/Docs/mdx",
+    "name": "CodeGroup"
+  },
+  "childrenRegion": {
+    "region": "body"
+  },
+  "children": {
+    "kind": "markdown"
+  },
+  "props": []
+}

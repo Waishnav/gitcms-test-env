@@ -1,0 +1,21 @@
+{
+  "dialect": "mdx-jsx",
+  "childrenRegion": {
+    "region": "body"
+  },
+  "children": {
+    "kind": "markdown"
+  },
+  "props": [
+    {
+      "name": "type",
+      "label": "Type",
+      "type": "select",
+      "options": [
+        "warning",
+        "note",
+        "tip"
+      ]
+    }
+  ]
+}

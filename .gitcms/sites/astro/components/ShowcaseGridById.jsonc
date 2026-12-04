@@ -1,0 +1,18 @@
+{
+  "dialect": "mdx-jsx",
+  "import": {
+    "from": "./_whats-new-components/ShowcaseGridById.astro",
+    "default": true
+  },
+  "children": {
+    "kind": "none"
+  },
+  "props": [
+    {
+      "name": "ids",
+      "label": "Ids",
+      "required": true,
+      "type": "text"
+    }
+  ]
+}

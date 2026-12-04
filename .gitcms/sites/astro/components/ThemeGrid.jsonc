@@ -1,0 +1,32 @@
+{
+  "dialect": "mdx-jsx",
+  "import": {
+    "from": "./_whats-new-components/ThemeGrid.astro",
+    "default": true
+  },
+  "children": {
+    "kind": "none"
+  },
+  "props": [
+    {
+      "name": "date",
+      "label": "Date",
+      "type": "text"
+    },
+    {
+      "name": "excluded",
+      "label": "Excluded",
+      "type": "text"
+    },
+    {
+      "name": "version",
+      "label": "Version",
+      "type": "text"
+    },
+    {
+      "name": "updatedBefore",
+      "label": "Updated Before",
+      "type": "text"
+    }
+  ]
+}

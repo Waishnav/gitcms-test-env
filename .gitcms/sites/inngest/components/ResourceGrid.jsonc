@@ -1,0 +1,21 @@
+{
+  "dialect": "mdx-jsx",
+  "import": {
+    "from": "src/shared/Docs/Resources",
+    "name": "ResourceGrid"
+  },
+  "childrenRegion": {
+    "region": "body"
+  },
+  "children": {
+    "kind": "markdown"
+  },
+  "props": [
+    {
+      "name": "cols",
+      "label": "Cols",
+      "required": true,
+      "type": "number"
+    }
+  ]
+}

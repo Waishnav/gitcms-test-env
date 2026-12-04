@@ -1,0 +1,18 @@
+{
+  "dialect": "mdx-jsx",
+  "import": {
+    "from": "~/pages/showcase/_components/ShowcaseCard.astro",
+    "default": true
+  },
+  "children": {
+    "kind": "none"
+  },
+  "props": [
+    {
+      "name": "site",
+      "label": "Site",
+      "required": true,
+      "type": "text"
+    }
+  ]
+}
