@@ -1,0 +1,42 @@
+{
+  "dialect": "mdx-jsx",
+  "import": {
+    "from": "src/shared/Docs/mdx",
+    "name": "Property"
+  },
+  "childrenRegion": {
+    "region": "body"
+  },
+  "children": {
+    "kind": "markdown"
+  },
+  "props": [
+    {
+      "name": "name",
+      "label": "Name",
+      "required": true,
+      "type": "text"
+    },
+    {
+      "name": "type",
+      "label": "Type",
+      "required": true,
+      "type": "text"
+    },
+    {
+      "name": "required",
+      "label": "Required",
+      "type": "boolean"
+    },
+    {
+      "name": "attribute",
+      "label": "Attribute",
+      "type": "boolean"
+    },
+    {
+      "name": "version",
+      "label": "Version",
+      "type": "text"
+    }
+  ]
+}

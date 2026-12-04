@@ -1,0 +1,40 @@
+{
+  "dialect": "mdx-jsx",
+  "import": {
+    "from": "src/shared/Docs/mdx",
+    "name": "Card"
+  },
+  "childrenRegion": {
+    "region": "body"
+  },
+  "children": {
+    "kind": "markdown"
+  },
+  "props": [
+    {
+      "name": "href",
+      "label": "Href",
+      "required": true,
+      "type": "url"
+    },
+    {
+      "name": "title",
+      "label": "Title",
+      "required": true,
+      "type": "text"
+    },
+    {
+      "name": "icon",
+      "label": "Icon",
+      "type": "text"
+    },
+    {
+      "name": "iconPlacement",
+      "label": "Icon Placement",
+      "type": "select",
+      "options": [
+        "top"
+      ]
+    }
+  ]
+}

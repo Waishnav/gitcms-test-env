@@ -1,0 +1,4 @@
+{
+  "label": "Cta box",
+  "source": "{% include cta-box.html\n  headline=\"Privacy-first analytics with no cookies and no consent banner required\"\n  link=\"/cookieless-web-analytics\"\n  link_text=\"How it works\"\n  secondary_link=\"/register\"\n  secondary_text=\"Start free trial\"\n%}"
+}
