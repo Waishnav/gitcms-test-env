@@ -1,0 +1,77 @@
+{
+  "label": "Posts",
+  "git_path": "/content/posts/",
+  "file_extension": ".md",
+  "filename_pattern": "",
+  "collection_type": "flat",
+  "section_page": "_index",
+  "frontmatter_schema": [
+    {
+      "name": "title",
+      "type": "title",
+      "label": "Title",
+      "required": true
+    },
+    {
+      "name": "description",
+      "type": "richtext",
+      "label": "Description",
+      "required": true
+    },
+    {
+      "name": "date",
+      "type": "datetime",
+      "label": "Date",
+      "required": false,
+      "withTime": true
+    },
+    {
+      "name": "authors",
+      "type": "multiselect",
+      "label": "Authors",
+      "required": false,
+      "options": [
+        "livia",
+        "justin",
+        "kaiya",
+        "admin"
+      ],
+      "allowCustom": true,
+      "color": "blue"
+    },
+    {
+      "name": "image",
+      "type": "image",
+      "label": "Image",
+      "required": false
+    },
+    {
+      "name": "video_embed",
+      "type": "url",
+      "label": "Video embed",
+      "required": false
+    },
+    {
+      "name": "tags",
+      "type": "multiselect",
+      "label": "Tags",
+      "required": false,
+      "options": [
+        "business",
+        "food",
+        "lifestyle",
+        "shopping",
+        "sport"
+      ],
+      "allowCustom": true,
+      "color": "blue"
+    },
+    {
+      "name": "featured",
+      "type": "boolean",
+      "label": "Featured",
+      "required": false,
+      "default": true
+    }
+  ]
+}

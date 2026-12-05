@@ -1,0 +1,44 @@
+{
+  "label": "Metadata",
+  "file": "_data/metadata.json",
+  "fields": [
+    {
+      "name": "title",
+      "type": "title",
+      "label": "Title",
+      "required": false
+    },
+    {
+      "name": "url",
+      "type": "url",
+      "label": "Url",
+      "required": false
+    },
+    {
+      "name": "language",
+      "type": "text",
+      "label": "Language",
+      "required": false
+    },
+    {
+      "name": "description",
+      "type": "richtext",
+      "label": "Description",
+      "required": false
+    },
+    {
+      "name": "author",
+      "type": "object",
+      "label": "Author",
+      "required": false,
+      "fields": [
+        {
+          "name": "name",
+          "type": "title",
+          "label": "Name",
+          "required": false
+        }
+      ]
+    }
+  ]
+}
