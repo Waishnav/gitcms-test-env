@@ -1,4 +1,0 @@
-{
-  "label": "Cta buttons",
-  "source": "{% include cta-buttons.html %}"
-}
