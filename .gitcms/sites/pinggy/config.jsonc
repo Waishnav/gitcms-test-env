@@ -31,17 +31,12 @@
     "quickstart",
     "docs",
     "know_your_port",
+    "pages",
     "compare",
-    "aidocs",
-    "about",
-    "app",
-    "cli",
-    "contact_us",
-    "help",
-    "ingress_for_dev_test_environments",
-    "privacy_policy",
-    "terms_of_service",
-    "tools",
-    "verificationlinkstmp7879"
+    "tools"
+  ],
+  "singletons": [
+    "app_releases",
+    "cli_releases"
   ]
 }

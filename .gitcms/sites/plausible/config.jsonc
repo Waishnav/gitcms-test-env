@@ -9,7 +9,7 @@
         "references": {
           "write": {
             "mode": "root_relative",
-            "base_path": "/assets/images"
+            "base_path": "/uploads"
           },
           "allow_default_library_fallback": true
         },
@@ -18,7 +18,7 @@
         },
         "driver": "git",
         "storage": {
-          "root_path": "assets/images"
+          "root_path": "uploads"
         }
       }
     ]
@@ -31,5 +31,13 @@
     "changes",
     "articles",
     "jobs"
+  ],
+  "singletons": [
+    "authors",
+    "site",
+    "faq",
+    "plans",
+    "testimonials",
+    "site-settings"
   ]
 }

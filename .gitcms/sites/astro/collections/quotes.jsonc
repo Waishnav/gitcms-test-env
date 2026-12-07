@@ -9,7 +9,7 @@
       "name": "author",
       "type": "object",
       "label": "Author",
-      "required": false,
+      "required": true,
       "fields": [
         {
           "name": "handle",
@@ -37,13 +37,13 @@
       "name": "url",
       "type": "url",
       "label": "Url",
-      "required": false
+      "required": true
     },
     {
       "name": "published",
       "type": "datetime",
       "label": "Published",
-      "required": false
+      "required": true
     }
   ]
 }

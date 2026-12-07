@@ -9,24 +9,36 @@
       "name": "title",
       "type": "title",
       "label": "Title",
-      "required": false
+      "required": true
     },
     {
       "name": "layout",
       "type": "text",
       "label": "Layout",
-      "required": false
+      "required": true
     },
     {
       "name": "description",
       "type": "richtext",
       "label": "Description",
-      "required": false
+      "required": true
     },
     {
       "name": "permalink",
       "type": "text",
       "label": "Permalink",
+      "required": true
+    },
+    {
+      "name": "image",
+      "type": "image",
+      "label": "Image",
+      "required": false
+    },
+    {
+      "name": "cta_headline",
+      "type": "text",
+      "label": "Cta headline",
       "required": false
     }
   ]
