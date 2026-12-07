@@ -60,12 +60,6 @@
       "display_name": "Starlight",
       "website_url": "https://starlight.astro.build",
       "root_path": "sites/starlight"
-    },
-    {
-      "key": "starlight-qa",
-      "display_name": "starlight-qa.example.com",
-      "website_url": "https://starlight-qa.example.com",
-      "root_path": ""
     }
   ]
 }
