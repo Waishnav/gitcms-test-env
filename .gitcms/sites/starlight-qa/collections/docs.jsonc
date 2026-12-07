@@ -1,0 +1,8 @@
+{
+  "label": "Docs",
+  "description": "",
+  "git_path": "src/content/docs",
+  "file_extension": ".md",
+  "filename_pattern": "",
+  "frontmatter_schema": []
+}
