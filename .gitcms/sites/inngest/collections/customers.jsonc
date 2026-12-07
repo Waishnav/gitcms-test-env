@@ -9,18 +9,30 @@
       "name": "title",
       "type": "title",
       "label": "Title",
-      "required": false
+      "required": true
     },
     {
       "name": "companyName",
       "type": "text",
       "label": "Company Name",
-      "required": false
+      "required": true
     },
     {
       "name": "logo",
       "type": "image",
       "label": "Logo",
+      "required": true
+    },
+    {
+      "name": "companyEmployees",
+      "type": "text",
+      "label": "Company Employees",
+      "required": false
+    },
+    {
+      "name": "logoScale",
+      "type": "number",
+      "label": "Logo Scale",
       "required": false
     },
     {
@@ -30,9 +42,9 @@
       "required": false
     },
     {
-      "name": "companyUseCase",
-      "type": "richtext",
-      "label": "Company Use Case",
+      "name": "pill",
+      "type": "text",
+      "label": "Pill",
       "required": false
     },
     {
@@ -76,6 +88,12 @@
       ]
     },
     {
+      "name": "companyUseCase",
+      "type": "richtext",
+      "label": "Company Use Case",
+      "required": false
+    },
+    {
       "name": "companyURL",
       "type": "url",
       "label": "Company URL",
@@ -83,15 +101,15 @@
     },
     {
       "name": "companyDescription",
-      "type": "text",
+      "type": "richtext",
       "label": "Company Description",
-      "required": false
+      "required": true
     },
     {
       "name": "ogImage",
       "type": "image",
       "label": "Og Image",
-      "required": false
+      "required": true
     }
   ]
 }

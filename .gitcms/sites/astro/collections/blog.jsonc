@@ -9,30 +9,65 @@
       "name": "title",
       "type": "title",
       "label": "Title",
-      "required": false
+      "required": true
     },
     {
       "name": "description",
       "type": "richtext",
       "label": "Description",
-      "required": false
+      "required": true
     },
     {
       "name": "publishDate",
-      "type": "datetime",
+      "type": "text",
       "label": "Publish Date",
-      "required": false
+      "required": true
     },
     {
       "name": "authors",
-      "type": "multiselect",
+      "type": "reference",
       "label": "Authors",
+      "required": true,
+      "data": "authors",
+      "multiple": true
+    },
+    {
+      "name": "homepageLink",
+      "type": "object",
+      "label": "Homepage Link",
       "required": false,
-      "options": [
-        "fred"
-      ],
-      "allowCustom": true,
-      "color": "blue"
+      "fields": [
+        {
+          "name": "title",
+          "type": "title",
+          "label": "Title",
+          "required": false
+        },
+        {
+          "name": "subtitle",
+          "type": "text",
+          "label": "Subtitle",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "permalink",
+      "type": "url",
+      "label": "Permalink",
+      "required": false
+    },
+    {
+      "name": "coverImage",
+      "type": "image",
+      "label": "Cover Image",
+      "required": false
+    },
+    {
+      "name": "socialImage",
+      "type": "image",
+      "label": "Social Image",
+      "required": false
     },
     {
       "name": "lang",
@@ -41,10 +76,73 @@
       "required": false
     },
     {
-      "name": "socialImage",
-      "type": "image",
-      "label": "Social Image",
+      "name": "coverImageAlt",
+      "type": "text",
+      "label": "Cover Image Alt",
       "required": false
+    },
+    {
+      "name": "startDate",
+      "type": "datetime",
+      "label": "Start Date",
+      "required": false
+    },
+    {
+      "name": "endDate",
+      "type": "datetime",
+      "label": "End Date",
+      "required": false
+    },
+    {
+      "name": "related",
+      "type": "multiselect",
+      "label": "Related",
+      "required": false,
+      "options": [
+        "astro-5100",
+        "astro-5110",
+        "astro-5120",
+        "astro-5130",
+        "astro-5140",
+        "astro-5150",
+        "astro-540",
+        "astro-550",
+        "astro-560",
+        "astro-570",
+        "astro-580",
+        "astro-590",
+        "astro-6",
+        "astro-610",
+        "astro-620",
+        "astro-710",
+        "cloudinary-loader",
+        "starlight-028",
+        "starlight-032",
+        "starlight-034",
+        "starlight-035",
+        "starlight-turns-one",
+        "whats-new-april-2025",
+        "whats-new-april-2026",
+        "whats-new-august-2025",
+        "whats-new-december-2025",
+        "whats-new-february-2025",
+        "whats-new-february-2026",
+        "whats-new-january-2025",
+        "whats-new-january-2026",
+        "whats-new-july-2025",
+        "whats-new-july-2026",
+        "whats-new-june-2025",
+        "whats-new-june-2026",
+        "whats-new-march-2025",
+        "whats-new-march-2026",
+        "whats-new-may-2025",
+        "whats-new-may-2026",
+        "whats-new-november-2025",
+        "whats-new-october-2025",
+        "whats-new-september-2025"
+      ],
+      "allowCustom": true,
+      "color": "blue"
     }
   ]
 }

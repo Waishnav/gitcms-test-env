@@ -34,8 +34,6 @@
   "collections": [
     "docs",
     "blog",
-    "content",
-    "components",
     "gitcms-qa"
   ]
 }

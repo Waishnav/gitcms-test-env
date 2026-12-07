@@ -1,8 +1,22 @@
 {
   "label": "Docs",
-  "git_path": "/src/docs/",
+  "git_path": "/src/docs/content/",
   "file_extension": ".mdx",
   "filename_pattern": "",
   "collection_type": "grouped",
-  "frontmatter_schema": []
+  "section_page": "index",
+  "frontmatter_schema": [
+    {
+      "name": "title",
+      "type": "title",
+      "label": "Title",
+      "required": true
+    },
+    {
+      "name": "description",
+      "type": "richtext",
+      "label": "Description",
+      "required": false
+    }
+  ]
 }
