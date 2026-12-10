@@ -1,0 +1,14 @@
+{
+  "dialect": "mdx-jsx",
+  "import": {
+    "from": "shared/Docs/mdx",
+    "name": "Steps"
+  },
+  "childrenRegion": {
+    "region": "body"
+  },
+  "children": {
+    "kind": "markdown"
+  },
+  "props": []
+}
