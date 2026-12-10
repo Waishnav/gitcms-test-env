@@ -31,12 +31,6 @@
     "blog",
     "changelog",
     "customers",
-    "shared",
-    "pages",
-    "docs-2",
-    "snippets"
-  ],
-  "singletons": [
-    "github"
+    "shared"
   ]
 }

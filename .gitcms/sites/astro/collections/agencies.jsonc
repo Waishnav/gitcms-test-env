@@ -9,25 +9,25 @@
       "name": "name",
       "type": "title",
       "label": "Name",
-      "required": false
+      "required": true
     },
     {
       "name": "location",
       "type": "text",
       "label": "Location",
-      "required": false
+      "required": true
     },
     {
       "name": "url",
-      "type": "url",
+      "type": "richtext",
       "label": "Url",
-      "required": false
+      "required": true
     },
     {
       "name": "image",
       "type": "image",
       "label": "Image",
-      "required": false
+      "required": true
     },
     {
       "name": "imageAlt",
@@ -37,15 +37,15 @@
     },
     {
       "name": "contactLink",
-      "type": "url",
+      "type": "text",
       "label": "Contact Link",
-      "required": false
+      "required": true
     },
     {
       "name": "description",
       "type": "richtext",
       "label": "Description",
-      "required": false
+      "required": true
     }
   ]
 }

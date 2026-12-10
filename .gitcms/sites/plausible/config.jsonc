@@ -9,7 +9,7 @@
         "references": {
           "write": {
             "mode": "root_relative",
-            "base_path": "/assets/images"
+            "base_path": "/uploads"
           },
           "allow_default_library_fallback": true
         },
@@ -18,20 +18,26 @@
         },
         "driver": "git",
         "storage": {
-          "root_path": "assets/images"
+          "root_path": "uploads"
         }
       }
     ]
   },
   "ssg_framework": "jekyll",
   "frontmatter_format": "yaml",
-  "publishing_mode": "direct_publish",
+  "publishing_mode": "editorial_workflow",
   "collections": [
     "posts",
+    "changes",
     "articles",
     "jobs"
   ],
   "singletons": [
-    "authors"
+    "authors",
+    "site",
+    "faq",
+    "plans",
+    "testimonials",
+    "site-settings"
   ]
 }

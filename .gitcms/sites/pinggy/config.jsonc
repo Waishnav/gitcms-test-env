@@ -25,23 +25,19 @@
   },
   "ssg_framework": "hugo",
   "frontmatter_format": "yaml",
+  "sitemap_url": "https://pinggy.io/sitemap.xml",
   "publishing_mode": "editorial_workflow",
   "collections": [
     "blog",
     "quickstart",
     "docs",
     "know_your_port",
+    "pages",
     "compare",
-    "aidocs",
-    "about",
-    "app",
-    "cli",
-    "contact_us",
-    "help",
-    "ingress_for_dev_test_environments",
-    "privacy_policy",
-    "terms_of_service",
-    "tools",
-    "verificationlinkstmp7879"
+    "tools"
+  ],
+  "singletons": [
+    "app_releases",
+    "cli_releases"
   ]
 }

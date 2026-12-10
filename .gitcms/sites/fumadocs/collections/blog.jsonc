@@ -9,19 +9,19 @@
       "name": "title",
       "type": "title",
       "label": "Title",
-      "required": false
+      "required": true
     },
     {
       "name": "description",
       "type": "richtext",
       "label": "Description",
-      "required": false
+      "required": true
     },
     {
       "name": "authors",
       "type": "multiselect",
       "label": "Authors",
-      "required": false,
+      "required": true,
       "options": [
         "fuma"
       ],
@@ -32,6 +32,25 @@
       "name": "date",
       "type": "datetime",
       "label": "Date",
+      "required": true
+    },
+    {
+      "name": "tags",
+      "type": "multiselect",
+      "label": "Tags",
+      "required": false,
+      "options": [
+        "Release",
+        "Fumadocs MDX",
+        "Fumadocs OpenAPI"
+      ],
+      "allowCustom": true,
+      "color": "blue"
+    },
+    {
+      "name": "ogImage",
+      "type": "image",
+      "label": "Og Image",
       "required": false
     }
   ]

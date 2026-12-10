@@ -4,6 +4,7 @@
   "file_extension": ".mdx",
   "filename_pattern": "",
   "collection_type": "grouped",
+  "section_page": "index",
   "frontmatter_schema": [
     {
       "name": "title",
@@ -18,9 +19,22 @@
       "required": false
     },
     {
+      "name": "index",
+      "type": "boolean",
+      "label": "Index",
+      "required": false,
+      "default": true
+    },
+    {
       "name": "icon",
       "type": "text",
       "label": "Icon",
+      "required": false
+    },
+    {
+      "name": "preview",
+      "type": "text",
+      "label": "Preview",
       "required": false
     }
   ]

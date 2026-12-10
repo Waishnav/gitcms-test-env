@@ -1,0 +1,4 @@
+{
+  "label": "Cta box 3",
+  "source": "{% include cta-box.html\n  headline=\"Looking for a simple privacy-first alternative to Google Analytics?\"\n  link=\"/register\"\n  link_text=\"Start free trial\"\n  secondary_link=\"/plausible.io\"\n  secondary_text=\"View live demo\"\n%}"
+}

@@ -1,0 +1,43 @@
+{
+  "label": "Authors",
+  "file": "src/data/authors/authors.json",
+  "kind": "map",
+  "fields": [
+    {
+      "name": "name",
+      "type": "title",
+      "label": "Name",
+      "required": true
+    },
+    {
+      "name": "image",
+      "type": "image",
+      "label": "Image",
+      "required": true
+    },
+    {
+      "name": "github",
+      "type": "url",
+      "label": "Github",
+      "required": false
+    },
+    {
+      "name": "twitter",
+      "type": "url",
+      "label": "Twitter",
+      "required": false
+    },
+    {
+      "name": "mastodon",
+      "type": "url",
+      "label": "Mastodon",
+      "required": false
+    },
+    {
+      "name": "bluesky",
+      "type": "url",
+      "label": "Bluesky",
+      "required": false
+    }
+  ]
+}
