@@ -1,0 +1,35 @@
+{
+  "dialect": "mdx-jsx",
+  "import": {
+    "from": "./_whats-new-components/YouTubeGrid.astro",
+    "default": true
+  },
+  "children": {
+    "kind": "none"
+  },
+  "props": [
+    {
+      "name": "videos",
+      "label": "Videos",
+      "type": "list",
+      "fields": [
+        {
+          "name": "id",
+          "label": "ID",
+          "type": "url"
+        },
+        {
+          "name": "title",
+          "label": "Title",
+          "type": "text"
+        }
+      ],
+      "itemLabel": "{title}"
+    },
+    {
+      "name": "maxCols",
+      "label": "Max Cols",
+      "type": "number"
+    }
+  ]
+}
