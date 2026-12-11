@@ -9,4 +9,4 @@ published: 2022-08-30
 
 I think I just realized why I like @astrodotbuild... it reminds me of php.
 
-QA schedule marker b79f1c8.
+QA stale marker b79f1c8.
