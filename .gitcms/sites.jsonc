@@ -60,6 +60,12 @@
       "display_name": "Starlight",
       "website_url": "https://starlight.astro.build",
       "root_path": "sites/starlight"
+    },
+    {
+      "key": "qa-fixes",
+      "display_name": "Qa Fixes",
+      "website_url": "https://qa-fixes.gitcms-qa.dev",
+      "root_path": "sites/qa-fixes"
     }
   ]
 }
