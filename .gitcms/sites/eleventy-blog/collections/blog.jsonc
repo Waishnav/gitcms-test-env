@@ -1,5 +1,5 @@
 {
-  "label": "Blog",
+  "label": "Journal",
   "git_path": "/content/blog/",
   "file_extension": ".md",
   "filename_pattern": "",
@@ -45,6 +45,11 @@
       "type": "image",
       "label": "Og",
       "required": true
+    },
+    {
+      "name": "kicker",
+      "type": "text",
+      "required": false
     }
   ]
 }
