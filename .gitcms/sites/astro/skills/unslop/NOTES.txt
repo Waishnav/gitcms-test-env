@@ -1,1 +1,0 @@
-QA extra file for snapshot cat. Marker QA_SKILL_NOTE_7731.
