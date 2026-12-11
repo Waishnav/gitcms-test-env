@@ -48,6 +48,18 @@
       "display_name": "Starlight",
       "website_url": "https://starlight.astro.build",
       "root_path": "sites/starlight"
+    },
+    {
+      "key": "eleventy-blog",
+      "display_name": "Eleventy Blog",
+      "website_url": "https://11ty.org",
+      "root_path": "sites/eleventy-blog"
+    },
+    {
+      "key": "opencode",
+      "display_name": "Opencode",
+      "website_url": "https://opencode.ai",
+      "root_path": "sites/opencode"
     }
   ]
 }

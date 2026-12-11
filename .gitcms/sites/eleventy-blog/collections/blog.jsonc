@@ -1,0 +1,55 @@
+{
+  "label": "Journal",
+  "git_path": "/content/blog/",
+  "file_extension": ".md",
+  "filename_pattern": "",
+  "collection_type": "grouped",
+  "entry_layout": "folder",
+  "media": "entry_folder",
+  "frontmatter_schema": [
+    {
+      "name": "title",
+      "type": "title",
+      "label": "Title",
+      "required": true
+    },
+    {
+      "name": "description",
+      "type": "richtext",
+      "label": "Description",
+      "required": true
+    },
+    {
+      "name": "date",
+      "type": "datetime",
+      "label": "Date",
+      "required": true
+    },
+    {
+      "name": "tags",
+      "type": "multiselect",
+      "label": "Tags",
+      "required": true,
+      "options": [
+        "notes",
+        "basics",
+        "design",
+        "tools",
+        "writing"
+      ],
+      "allowCustom": true,
+      "color": "blue"
+    },
+    {
+      "name": "og",
+      "type": "image",
+      "label": "Og",
+      "required": true
+    },
+    {
+      "name": "kicker",
+      "type": "text",
+      "required": false
+    }
+  ]
+}
