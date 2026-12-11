@@ -66,6 +66,12 @@
       "display_name": "Qa Pending",
       "website_url": "https://qa-pending.gitcms-qa.dev",
       "root_path": "sites/qa-pending"
+    },
+    {
+      "key": "qa-closed",
+      "display_name": "Qa Closed",
+      "website_url": "https://qa-closed.gitcms-qa.dev",
+      "root_path": "sites/qa-closed"
     }
   ]
 }
