@@ -32,12 +32,6 @@
       "root_path": "sites/inngest"
     },
     {
-      "key": "pinggy",
-      "display_name": "Pinggy",
-      "website_url": "https://pinggy.io",
-      "root_path": "sites/pinggy"
-    },
-    {
       "key": "plausible",
       "display_name": "Plausible",
       "website_url": "https://plausible.io",
