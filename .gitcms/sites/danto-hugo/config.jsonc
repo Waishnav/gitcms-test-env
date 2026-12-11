@@ -28,6 +28,11 @@
   "publishing_mode": "editorial_workflow",
   "collections": [
     "posts",
+    "pages",
     "authors"
+  ],
+  "singletons": [
+    "menu-main",
+    "params"
   ]
 }

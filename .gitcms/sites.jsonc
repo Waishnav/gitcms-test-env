@@ -10,13 +10,25 @@
     {
       "key": "danto-hugo",
       "display_name": "Danto Hugo",
-      "website_url": "https://gohugo.io",
+      "website_url": "https://gohugo.org",
       "root_path": "sites/danto-hugo"
+    },
+    {
+      "key": "docusaurus",
+      "display_name": "Docusaurus",
+      "website_url": "https://docusaurus.io/",
+      "root_path": "sites/docusaurus"
+    },
+    {
+      "key": "eleventy-blog",
+      "display_name": "Eleventy Blog",
+      "website_url": "https://11ty.org",
+      "root_path": "sites/eleventy-blog"
     },
     {
       "key": "fumadocs",
       "display_name": "Fumadocs",
-      "website_url": "https://fumadocs.dev",
+      "website_url": "https://fumadocs.com",
       "root_path": "sites/fumadocs"
     },
     {
@@ -24,6 +36,12 @@
       "display_name": "Inngest",
       "website_url": "https://www.inngest.com",
       "root_path": "sites/inngest"
+    },
+    {
+      "key": "opencode",
+      "display_name": "Opencode",
+      "website_url": "https://opencode.ai",
+      "root_path": "sites/opencode"
     },
     {
       "key": "pinggy",
