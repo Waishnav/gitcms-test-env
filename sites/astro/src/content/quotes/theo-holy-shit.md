@@ -8,5 +8,3 @@ published: 2021-09-12
 ---
 
 Rebuilt my blog with Astro out of pure curiosity… holy @%&?!
-
-QA publish marker b79f1c8.
