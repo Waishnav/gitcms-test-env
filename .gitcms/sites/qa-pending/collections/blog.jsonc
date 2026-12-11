@@ -1,0 +1,15 @@
+{
+  "label": "Articles",
+  "git_path": "/src/content/blog/",
+  "file_extension": ".md",
+  "filename_pattern": "",
+  "collection_type": "flat",
+  "frontmatter_schema": [
+    {
+      "name": "title",
+      "type": "title",
+      "label": "Title",
+      "required": false
+    }
+  ]
+}
