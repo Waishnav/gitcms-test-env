@@ -20,12 +20,6 @@
       "root_path": "sites/docusaurus"
     },
     {
-      "key": "eleventy-blog",
-      "display_name": "Eleventy Blog",
-      "website_url": "https://11ty.org",
-      "root_path": "sites/eleventy-blog"
-    },
-    {
       "key": "fumadocs",
       "display_name": "Fumadocs",
       "website_url": "https://fumadocs.com",
@@ -36,12 +30,6 @@
       "display_name": "Inngest",
       "website_url": "https://www.inngest.com",
       "root_path": "sites/inngest"
-    },
-    {
-      "key": "opencode",
-      "display_name": "Opencode",
-      "website_url": "https://opencode.ai",
-      "root_path": "sites/opencode"
     },
     {
       "key": "pinggy",
