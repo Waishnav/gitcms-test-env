@@ -60,12 +60,6 @@
       "display_name": "Starlight",
       "website_url": "https://starlight.astro.build",
       "root_path": "sites/starlight"
-    },
-    {
-      "key": "qa-pending",
-      "display_name": "Qa Pending",
-      "website_url": "https://qa-pending.gitcms-qa.dev",
-      "root_path": "sites/qa-pending"
     }
   ]
 }
