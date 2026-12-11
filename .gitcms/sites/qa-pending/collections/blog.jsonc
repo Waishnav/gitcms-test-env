@@ -1,5 +1,5 @@
 {
-  "label": "Blog",
+  "label": "Articles",
   "git_path": "/src/content/blog/",
   "file_extension": ".md",
   "filename_pattern": "",
