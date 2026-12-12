@@ -5,8 +5,8 @@
     "cli",
     "headless",
     "mdx",
-    "qa-sidebar-append",
-    "qa-884-page"
+    "qa-884-page",
+    "qa-sidebar-append"
   ],
   "title": "QA stack 884"
 }
