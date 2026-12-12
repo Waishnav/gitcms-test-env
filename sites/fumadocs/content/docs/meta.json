@@ -4,7 +4,8 @@
     "ui",
     "cli",
     "headless",
-    "mdx"
+    "mdx",
+    "qa-sidebar-append"
   ],
   "title": "QA stack 884"
 }
