@@ -1,3 +1,3 @@
 {
-  "pages": ["(framework)", "ui", "headless", "mdx", "cli"]
+  "pages": ["kitchen-sink", "(framework)", "ui", "headless", "mdx", "cli"]
 }

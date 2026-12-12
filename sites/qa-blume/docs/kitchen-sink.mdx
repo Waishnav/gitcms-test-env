@@ -1,0 +1,244 @@
+---
+title: Kitchen sink
+description: Every Blume syntax GitCMS edits, on one page.
+---
+
+Each section uses one Blume syntax. Sections marked *kept as written* stay raw source in the editor on purpose.
+
+## Variables
+
+The current version is {{version}}.
+
+{{version}}
+
+## Callouts
+
+<Callout title="Info">The default type.</Callout>
+
+<Callout type="note" title="Note">A note.</Callout>
+
+<Callout type="tip" title="Tip">A tip.</Callout>
+
+<Callout type="success" title="Success">It worked.</Callout>
+
+<Callout type="warning" title="Warning">Careful.</Callout>
+
+<Callout type="danger" title="Danger">Stop.</Callout>
+
+## `:::` callouts
+
+:::note
+Note.
+:::
+
+:::tip[Titled tip]
+Tip with a title.
+:::
+
+:::info
+Info.
+:::
+
+:::success
+Success.
+:::
+
+:::warning
+Warning.
+:::
+
+:::danger
+Danger.
+:::
+
+:::caution
+Alias of warning.
+:::
+
+## GitHub alerts
+
+> [!NOTE]
+> A GitHub-style note.
+
+> [!TIP]
+> A tip.
+
+> [!IMPORTANT]
+> Shown as a note in Blume.
+
+> [!WARNING]
+> A warning.
+
+> [!CAUTION]
+> Shown as danger in Blume.
+
+## Cards
+
+<CardGroup cols={2}>
+  <Card title="Quickstart" href="/quickstart" icon="rocket">
+    Get going in a minute.
+  </Card>
+  <Card title="Components" href="/components" icon="blocks">
+    Everything built in.
+  </Card>
+</CardGroup>
+
+## Steps
+
+<Steps>
+  <Step title="Install">
+    Run `npx blume init`.
+  </Step>
+  <Step title="Write">
+    Add pages under `docs/`.
+  </Step>
+</Steps>
+
+## Tabs
+
+<Tabs syncKey="pm">
+  <Tab title="npm" icon="package">
+    `npm i blume`
+  </Tab>
+  <Tab title="pnpm">
+    `pnpm add blume`
+  </Tab>
+</Tabs>
+
+## Accordion
+
+<Accordion>
+  <AccordionItem title="Is it free?" defaultOpen>
+    Yes.
+  </AccordionItem>
+  <AccordionItem title="Does it use Astro?" description="Under the hood">
+    Yes, hidden in `.blume/`.
+  </AccordionItem>
+</Accordion>
+
+## Expandable
+
+<Expandable title="Show details">
+  Hidden until opened.
+</Expandable>
+
+## File tree
+
+<FileTree>
+- docs/
+  - index.mdx
+  - guides/
+    - meta.ts
+- blume.config.ts
+</FileTree>
+
+## Columns
+
+<Columns cols={2}>
+  <Column>
+    Left column.
+  </Column>
+  <Column>
+    Right column.
+  </Column>
+</Columns>
+
+## Frame, Panel, Tile
+
+<Frame caption="A framed image">
+  ![Logo](/logo.png)
+</Frame>
+
+<Panel title="Panel">
+  Panel content.
+</Panel>
+
+<Tile title="Tile" description="A small card">
+  Tile content.
+</Tile>
+
+## View and Visibility
+
+<View title="JavaScript">
+  Shown when the JavaScript view is picked.
+</View>
+
+<Visibility for="agents">
+  Only agents read this.
+</Visibility>
+
+## Code group
+
+<CodeGroup>
+```bash npm
+npm i blume
+```
+```bash pnpm
+pnpm add blume
+```
+</CodeGroup>
+
+## API fields
+
+<ParamField query="limit" type="number" required>
+  How many items to return.
+</ParamField>
+
+<ResponseField name="items" type="array">
+  The returned items.
+</ResponseField>
+
+<RequestExample>
+```bash curl
+curl https://api.example.com/items?limit=10
+```
+</RequestExample>
+
+<ResponseExample>
+```json 200
+{ "items": [] }
+```
+</ResponseExample>
+
+## Inline
+
+A <Badge variant="tip">New</Badge> badge and an <Icon icon="star" /> icon in a sentence.
+
+## Prompt
+
+<Prompt description="Summarise this page" actions={["copy","cursor"]}>
+  Summarise the page in three bullets.
+</Prompt>
+
+## Embeds
+
+<YouTube id="dQw4w9WgXcQ" title="A video" />
+
+<GithubInfo owner="haydenbleasel" repo="blume" />
+
+## Include
+
+<include>./_snippets/hello.mdx</include>
+
+## Kept as written
+
+Tooltip (its paragraph stays raw): <Tooltip tip="More about this">hover me</Tooltip>.
+
+<Tree>
+  <Tree.Folder name="src">
+    <Tree.File name="index.ts" />
+  </Tree.Folder>
+</Tree>
+
+<Diff lang="ts">
+```ts before
+const a = 1
+```
+```ts after
+const a = 2
+```
+</Diff>
+
+<Color>
+  <Color.Item name="Brand" value="#000000" />
+</Color>

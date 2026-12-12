@@ -1,0 +1,164 @@
+---
+title: Kitchen sink
+description: Every Fumadocs syntax GitCMS edits, on one page.
+---
+
+Each section uses one Fumadocs syntax. Sections marked *kept as written* stay raw source in the editor on purpose.
+
+## Callouts
+
+<Callout title="Info callout">
+The default type. **Markdown** works inside.
+</Callout>
+
+<Callout type="warn" title="Warn">
+Rendered as a warning.
+</Callout>
+
+<Callout type="error" title="Error">
+Something broke.
+</Callout>
+
+<Callout type="success" title="Success">
+It worked.
+</Callout>
+
+<Callout type="idea" title="Idea">
+Try this next.
+</Callout>
+
+## `:::` admonitions
+
+These need the **Fumadocs admonitions** add-on, on for this site.
+
+:::note
+A note, rendered as info.
+:::
+
+:::tip[With a title]
+A tip with its own title.
+:::
+
+:::warning
+Careful here.
+:::
+
+:::danger
+Rendered as error.
+:::
+
+:::success
+Done.
+:::
+
+## Cards
+
+<Cards>
+  <Card title="Getting started" href="/docs">
+    Install and run your first page.
+  </Card>
+  <Card title="Components" href="/docs/ui">
+    Everything Fumadocs UI ships.
+  </Card>
+</Cards>
+
+## Steps
+
+<Steps>
+<Step>
+### Install
+
+Add the packages.
+</Step>
+<Step>
+### Configure
+
+Point the source at your content.
+</Step>
+</Steps>
+
+## Tabs
+
+<Tabs items={['npm', 'pnpm', 'yarn']}>
+  <Tab value="npm">Install with npm.</Tab>
+  <Tab value="pnpm">Install with pnpm.</Tab>
+  <Tab value="yarn">Install with yarn.</Tab>
+</Tabs>
+
+## Accordions
+
+<Accordions>
+  <Accordion title="Is it free?">
+    Yes, Fumadocs is open source.
+  </Accordion>
+  <Accordion title="Does it support i18n?">
+    Yes, with `meta.<lang>.json` files.
+  </Accordion>
+</Accordions>
+
+## File tree
+
+<Files>
+  <Folder name="app" defaultOpen>
+    <File name="layout.tsx" />
+    <File name="page.tsx" />
+  </Folder>
+  <File name="package.json" />
+</Files>
+
+## Code tabs
+
+```ts tab="Server" title="server.ts"
+export const handler = () => new Response('ok')
+```
+
+```ts tab="Client"
+const res = await fetch('/api')
+```
+
+```bash tab="Shell"
+curl localhost:3000/api
+```
+
+## Install command
+
+```package-install
+fumadocs-ui fumadocs-core
+```
+
+## Type table
+
+<TypeTable
+  type={{
+    title: { description: 'Page title', type: 'string', default: 'undefined' },
+    full: { description: 'Full-width page', type: 'boolean', default: 'false' },
+  }}
+/>
+
+## GitHub info
+
+<GithubInfo owner="fuma-nama" repo="fumadocs" />
+
+## Include
+
+<include>./kitchen-sink-snippet.mdx</include>
+
+## Custom heading id [#custom-anchor]
+
+*Kept as written:* the `[#custom-anchor]` suffix above stays literal text for now.
+
+## Kept as written
+
+```npm
+npm i fumadocs-ui
+```
+
+```mermaid
+graph TD; A-->B;
+```
+
+A plain fence stays a normal code block:
+
+```ts
+console.log('plain code block')
+```
