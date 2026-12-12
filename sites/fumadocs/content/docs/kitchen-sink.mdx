@@ -7,7 +7,7 @@ Each section uses one Fumadocs syntax. Sections marked *kept as written* stay ra
 
 ## Callouts
 
-<Callout title="Info callout">
+<Callout title="Info callout" type="idea">
 The default type. **Markdown** works inside.
 </Callout>
 
@@ -66,33 +66,34 @@ Done.
 
 <Steps>
 <Step>
-### Install
+### Install QA
 
 Add the packages.
 </Step>
 <Step>
-### Configure
-
-Point the source at your content.
+### Verify QA
 </Step>
 </Steps>
 
 ## Tabs
 
-<Tabs items={['npm', 'pnpm', 'yarn']}>
-  <Tab value="npm">Install with npm.</Tab>
+<Tabs items={['npm-qa', 'pnpm', 'bun']} groupId="qa-pm" persist>
+  <Tab value="npm-qa" id="npm-qa">Install with npm.</Tab>
   <Tab value="pnpm">Install with pnpm.</Tab>
-  <Tab value="yarn">Install with yarn.</Tab>
+  <Tab value="bun">
+  </Tab>
 </Tabs>
 
 ## Accordions
 
 <Accordions>
-  <Accordion title="Is it free?">
+  <Accordion title="Is it free QA?" id="free-qa">
     Yes, Fumadocs is open source.
   </Accordion>
   <Accordion title="Does it support i18n?">
     Yes, with `meta.<lang>.json` files.
+  </Accordion>
+  <Accordion title="QA item">
   </Accordion>
 </Accordions>
 
@@ -101,19 +102,24 @@ Point the source at your content.
 <Files>
   <Folder name="app" defaultOpen>
     <File name="layout.tsx" />
-    <File name="page.tsx" />
+    <File name="page.qa.tsx" />
   </Folder>
-  <File name="package.json" />
+  <Folder name="qa-folder">
+  </Folder>
+  <File name="qa-file.ts" />
 </Files>
 
 ## Code tabs
 
-```ts tab="Server" title="server.ts"
-export const handler = () => new Response('ok')
+```javascript tab="ServerQA" title="server.ts"
+export const handler = () => new Response('ok') // qa
 ```
 
 ```ts tab="Client"
 const res = await fetch('/api')
+```
+
+```bash tab="Worker"
 ```
 
 ```bash tab="Shell"
@@ -123,21 +129,22 @@ curl localhost:3000/api
 ## Install command
 
 ```package-install
-fumadocs-ui fumadocs-core
+fumadocs-ui fumadocs-core qa-pkg
 ```
 
 ## Type table
 
 <TypeTable
   type={{
-    title: { description: 'Page title', type: 'string', default: 'undefined' },
+    title: { description: 'Page title QA', type: 'string', default: 'undefined' },
+    qaFlag: { type: '' },
     full: { description: 'Full-width page', type: 'boolean', default: 'false' },
   }}
 />
 
 ## GitHub info
 
-<GithubInfo owner="fuma-nama" repo="fumadocs" />
+<GithubInfo owner="fuma-nama" repo="fumadocs" baseUrl="https://qa.example" />
 
 ## Include
 
