@@ -1,3 +1,10 @@
 {
-  "pages": ["(framework)", "ui", "cli", "headless", "mdx"]
+  "pages": [
+    "(framework)",
+    "ui",
+    "cli",
+    "headless",
+    "mdx"
+  ],
+  "title": "QA stack 884"
 }
