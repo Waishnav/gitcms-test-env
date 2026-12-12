@@ -220,6 +220,19 @@ A <Badge variant="tip">New</Badge> badge and an <Icon icon="star" /> icon in a s
 
 <include>./_snippets/hello.mdx</include>
 
+## Diff
+
+<Diff lang="ts" old={`const a = 1`} new={`const a = 2`} />
+
+## Type table
+
+<TypeTable
+  type={{
+    title: { description: 'Page title', type: 'string', default: 'undefined' },
+    draft: { description: 'Hide from the build', type: 'boolean', default: 'false' },
+  }}
+/>
+
 ## Kept as written
 
 Tooltip (its paragraph stays raw): <Tooltip tip="More about this">hover me</Tooltip>.
@@ -229,15 +242,6 @@ Tooltip (its paragraph stays raw): <Tooltip tip="More about this">hover me</Tool
     <Tree.File name="index.ts" />
   </Tree.Folder>
 </Tree>
-
-<Diff lang="ts">
-```ts before
-const a = 1
-```
-```ts after
-const a = 2
-```
-</Diff>
 
 <Color>
   <Color.Item name="Brand" value="#000000" />
