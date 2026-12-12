@@ -1,3 +1,4 @@
 {
-  "pages": ["next", "react-router", "tanstack-start", "waku", "astro"]
+  "pages": ["next", "react-router", "tanstack-start", "waku", "astro"],
+  "title": "QA i18n"
 }
