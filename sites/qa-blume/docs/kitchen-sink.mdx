@@ -13,7 +13,7 @@ The current version is {{version}}.
 
 ## Callouts
 
-<Callout title="Info" type="tip" icon="star">The default type.</Callout>
+<Callout title="Info">The default type.</Callout>
 
 <Callout type="note" title="Note">A note.</Callout>
 
@@ -86,33 +86,33 @@ Alias of warning.
 ## Steps
 
 <Steps>
-  <Step title="Install QA" icon="check">
+  <Step title="Install">
     Run `npx blume init`.
   </Step>
-  <Step title="Verify QA">
+  <Step title="Write">
+    Add pages under `docs/`.
   </Step>
 </Steps>
 
 ## Tabs
 
 <Tabs syncKey="pm">
-  <Tab title="npm-qa" icon="package">
+  <Tab title="npm" icon="package">
     `npm i blume`
   </Tab>
-  <Tab title="bun">
+  <Tab title="pnpm">
+    `pnpm add blume`
   </Tab>
 </Tabs>
 
 ## Accordion
 
 <Accordion>
-  <AccordionItem title="Is it free QA?">
+  <AccordionItem title="Is it free?" defaultOpen>
     Yes.
   </AccordionItem>
   <AccordionItem title="Does it use Astro?" description="Under the hood">
     Yes, hidden in `.blume/`.
-  </AccordionItem>
-  <AccordionItem title="QA item">
   </AccordionItem>
 </Accordion>
 
@@ -126,18 +126,17 @@ Alias of warning.
 
 <FileTree>
 - docs/
-  - index.qa.mdx
+  - index.mdx
   - guides/
     - meta.ts
-- qa-folder/
-- qa-file.ts
+- blume.config.ts
 </FileTree>
 
 ## Columns
 
 <Columns cols={2}>
   <Column>
-    Left column QA.11223312233
+    Left column.
   </Column>
   <Column>
     Right column.
@@ -203,7 +202,7 @@ curl https://api.example.com/items?limit=10
 
 ## Inline
 
-A QA   <Badge variant="warning">New</Badge> badge, an  icon and a <Tooltip tip="More about this">tooltip</Tooltip> in a sentence.
+A <Badge variant="tip">New</Badge> badge, an <Icon icon="star" /> icon and a <Tooltip tip="More about this">tooltip</Tooltip> in a sentence.
 
 ## Prompt
 
@@ -223,14 +222,13 @@ A QA   <Badge variant="warning">New</Badge> badge, an  icon and a <Tooltip tip="
 
 ## Diff
 
-<Diff lang="ts" old={`const a = 1 // qa`} new={`const a = 2`} />
+<Diff lang="ts" old={`const a = 1`} new={`const a = 2`} />
 
 ## Type table
 
 <TypeTable
   type={{
-    title: { description: 'Page title QA', type: 'string', default: 'undefined' },
-    qaFlag: { type: '' },
+    title: { description: 'Page title', type: 'string', default: 'undefined' },
     draft: { description: 'Hide from the build', type: 'boolean', default: 'false' },
   }}
 />
@@ -238,14 +236,11 @@ A QA   <Badge variant="warning">New</Badge> badge, an  icon and a <Tooltip tip="
 ## Kept as written
 
 <Tree>
-  <Tree.Folder name="src" defaultOpen>
-    <Tree.File name="index.qa.ts" />
-  </Tree.Folder>
-  <Tree.File name="extra.ts" />
-  <Tree.Folder name="qa-dir">
+  <Tree.Folder name="src">
+    <Tree.File name="index.ts" />
   </Tree.Folder>
 </Tree>
 
 <Color>
-  <Color.Item name="Brand" value="#112233" />
+  <Color.Item name="Brand" value="#000000" />
 </Color>
