@@ -25,7 +25,6 @@
   },
   "ssg_framework": "astro",
   "frontmatter_format": "yaml",
-  "require_approval": true,
   "publishing_mode": "editorial_workflow",
   "collections": [
     "docs"
