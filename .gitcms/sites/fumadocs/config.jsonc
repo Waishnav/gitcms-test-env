@@ -28,7 +28,8 @@
   "publishing_mode": "editorial_workflow",
   "components": {
     "presets": [
-      "fumadocs"
+      "fumadocs",
+      "fumadocs-admonitions"
     ]
   },
   "collections": [
