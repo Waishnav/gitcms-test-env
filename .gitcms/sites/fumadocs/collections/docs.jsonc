@@ -1,10 +1,10 @@
 {
   "label": "Docs",
-  "description": "Official Fumadocs MDX with Callout, Cards, Tabs, and Steps",
   "git_path": "/content/docs/",
   "file_extension": ".mdx",
   "filename_pattern": "",
   "collection_type": "grouped",
+  "section_page": "index",
   "frontmatter_schema": [
     {
       "name": "title",
@@ -14,9 +14,16 @@
     },
     {
       "name": "description",
-      "type": "text",
+      "type": "richtext",
       "label": "Description",
       "required": false
+    },
+    {
+      "name": "index",
+      "type": "boolean",
+      "label": "Index",
+      "required": false,
+      "default": true
     },
     {
       "name": "icon",
@@ -25,9 +32,9 @@
       "required": false
     },
     {
-      "name": "full",
-      "type": "boolean",
-      "label": "Full width",
+      "name": "preview",
+      "type": "text",
+      "label": "Preview",
       "required": false
     }
   ]

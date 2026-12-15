@@ -1,0 +1,96 @@
+{
+  "label": "Site",
+  "file": "_data/site.yml",
+  "fields": [
+    {
+      "name": "subscriber_count",
+      "type": "text",
+      "label": "Subscriber count",
+      "required": false
+    },
+    {
+      "name": "subscriber_count_short",
+      "type": "text",
+      "label": "Subscriber count short",
+      "required": false
+    },
+    {
+      "name": "pageviews_tracked",
+      "type": "text",
+      "label": "Pageviews tracked",
+      "required": false
+    },
+    {
+      "name": "datacenter_ip_ranges",
+      "type": "text",
+      "label": "Datacenter ip ranges",
+      "required": false
+    },
+    {
+      "name": "uptime",
+      "type": "text",
+      "label": "Uptime",
+      "required": false
+    },
+    {
+      "name": "team_size",
+      "type": "text",
+      "label": "Team size",
+      "required": false
+    },
+    {
+      "name": "plausible_script_kb",
+      "type": "number",
+      "label": "Plausible script kb",
+      "required": false
+    },
+    {
+      "name": "ga4_script_kb",
+      "type": "number",
+      "label": "Ga4 script kb",
+      "required": false
+    },
+    {
+      "name": "script_ratio",
+      "type": "number",
+      "label": "Script ratio",
+      "required": false
+    },
+    {
+      "name": "plausible_script_kb_raw",
+      "type": "number",
+      "label": "Plausible script kb raw",
+      "required": false
+    },
+    {
+      "name": "ga4_script_kb_raw",
+      "type": "number",
+      "label": "Ga4 script kb raw",
+      "required": false
+    },
+    {
+      "name": "matomo_script_kb",
+      "type": "number",
+      "label": "Matomo script kb",
+      "required": false
+    },
+    {
+      "name": "matomo_script_kb_raw",
+      "type": "number",
+      "label": "Matomo script kb raw",
+      "required": false
+    },
+    {
+      "name": "co2_kwh_per_gb",
+      "type": "number",
+      "label": "Co2 kwh per gb",
+      "required": false
+    },
+    {
+      "name": "co2_kg_per_kwh",
+      "type": "number",
+      "label": "Co2 kg per kwh",
+      "required": false
+    }
+  ]
+}

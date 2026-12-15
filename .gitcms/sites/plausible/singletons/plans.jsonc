@@ -1,0 +1,97 @@
+{
+  "label": "Plans",
+  "file": "_data/plans.yml",
+  "kind": "list",
+  "fields": [
+    {
+      "name": "title",
+      "type": "title",
+      "label": "Title",
+      "required": true
+    },
+    {
+      "name": "tier",
+      "type": "text",
+      "label": "Tier",
+      "required": true
+    },
+    {
+      "name": "benefits",
+      "type": "multiselect",
+      "label": "Benefits",
+      "required": true,
+      "options": [
+        "10+ sites",
+        "10+ team members",
+        "3 years of data retention",
+        "5 years of data retention",
+        "5+ years of data retention",
+        "600+ Stats API requests per hour",
+        "Annotations",
+        "Consolidated View",
+        "Custom Properties",
+        "Data Studio Connector",
+        "Ecommerce revenue attribution",
+        "Email/Slack reports",
+        "Embedded Dashboards",
+        "Everything in Business",
+        "Everything in Growth",
+        "Everything in Starter",
+        "Funnels and user journeys",
+        "Goals and custom events",
+        "Google Analytics import",
+        "Intuitive, fast and privacy-friendly dashboard",
+        "Managed Proxy",
+        "One site",
+        "Priority support",
+        "Saved Segments",
+        "Scheduled raw event data exports",
+        "Shared Annotations",
+        "Shared Links",
+        "Shared Segments",
+        "Single Sign-On (SSO)",
+        "Sites API access",
+        "Stats API (600 requests per hour)",
+        "Team Management",
+        "Up to 10 sites",
+        "Up to 10 team members",
+        "Up to 3 sites",
+        "Up to 3 team members"
+      ],
+      "allowCustom": true,
+      "color": "blue"
+    },
+    {
+      "name": "default_price",
+      "type": "text",
+      "label": "Default price",
+      "required": false
+    },
+    {
+      "name": "style",
+      "type": "object",
+      "label": "Style",
+      "required": false,
+      "fields": [
+        {
+          "name": "main",
+          "type": "text",
+          "label": "Main",
+          "required": false
+        },
+        {
+          "name": "benefits_list",
+          "type": "text",
+          "label": "Benefits list",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "first_paint_price",
+      "type": "text",
+      "label": "First paint price",
+      "required": false
+    }
+  ]
+}

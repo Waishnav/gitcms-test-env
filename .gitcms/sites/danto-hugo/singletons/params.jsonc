@@ -1,0 +1,269 @@
+{
+  "label": "Site settings",
+  "file": "config.toml",
+  "key_path": "params",
+  "fields": [
+    {
+      "name": "cta_button",
+      "type": "object",
+      "label": "Cta button",
+      "required": false,
+      "fields": [
+        {
+          "name": "enable",
+          "type": "boolean",
+          "label": "Enable",
+          "required": false,
+          "default": true
+        },
+        {
+          "name": "cta_button_link",
+          "type": "text",
+          "label": "Link",
+          "required": false
+        },
+        {
+          "name": "cta_button_text",
+          "type": "text",
+          "label": "Text",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "logo",
+      "type": "image",
+      "label": "Logo",
+      "required": false
+    },
+    {
+      "name": "logo_dark",
+      "type": "image",
+      "label": "Logo dark",
+      "required": false
+    },
+    {
+      "name": "description",
+      "type": "richtext",
+      "label": "Description",
+      "required": false
+    },
+    {
+      "name": "color_scheme",
+      "type": "text",
+      "label": "Color scheme",
+      "required": false
+    },
+    {
+      "name": "hero",
+      "type": "object",
+      "label": "Hero",
+      "required": false,
+      "fields": [
+        {
+          "name": "hero__title",
+          "type": "title",
+          "label": "Title",
+          "required": false
+        },
+        {
+          "name": "enable",
+          "type": "boolean",
+          "label": "Enable",
+          "required": false,
+          "default": true
+        },
+        {
+          "name": "hero__description",
+          "type": "richtext",
+          "label": "Description",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "tags_section",
+      "type": "object",
+      "label": "Tags section",
+      "required": false,
+      "fields": [
+        {
+          "name": "enable",
+          "type": "boolean",
+          "label": "Enable",
+          "required": false,
+          "default": true
+        },
+        {
+          "name": "number_posts",
+          "type": "number",
+          "label": "Number posts",
+          "required": false
+        },
+        {
+          "name": "number_columns",
+          "type": "number",
+          "label": "Number columns",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "tag",
+      "type": "list",
+      "label": "Tag",
+      "required": false,
+      "itemLabel": "{tag}",
+      "fields": [
+        {
+          "name": "tag",
+          "type": "text",
+          "label": "Tag",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "authors_section",
+      "type": "object",
+      "label": "Authors section",
+      "required": false,
+      "fields": [
+        {
+          "name": "enable",
+          "type": "boolean",
+          "label": "Enable",
+          "required": false,
+          "default": true
+        },
+        {
+          "name": "section_title",
+          "type": "text",
+          "label": "Section title",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "footer",
+      "type": "object",
+      "label": "Footer",
+      "required": false,
+      "fields": [
+        {
+          "name": "footer__description",
+          "type": "richtext",
+          "label": "Description",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "social",
+      "type": "list",
+      "label": "Social",
+      "required": false,
+      "itemLabel": "{name}",
+      "fields": [
+        {
+          "name": "name",
+          "type": "title",
+          "label": "Name",
+          "required": false
+        },
+        {
+          "name": "icon",
+          "type": "text",
+          "label": "Icon",
+          "required": false
+        },
+        {
+          "name": "link",
+          "type": "url",
+          "label": "Link",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "mailchimp",
+      "type": "object",
+      "label": "Mailchimp",
+      "required": false,
+      "fields": [
+        {
+          "name": "mailchimp__title",
+          "type": "title",
+          "label": "Title",
+          "required": false
+        },
+        {
+          "name": "enable",
+          "type": "boolean",
+          "label": "Enable",
+          "required": false,
+          "default": true
+        },
+        {
+          "name": "mailchimp__description",
+          "type": "richtext",
+          "label": "Description",
+          "required": false
+        },
+        {
+          "name": "mailchimp__identifier",
+          "type": "text",
+          "label": "Identifier",
+          "required": false
+        },
+        {
+          "name": "mailchimp__input__text",
+          "type": "text",
+          "label": "Input  text",
+          "required": false
+        },
+        {
+          "name": "mailchimp__button__text",
+          "type": "text",
+          "label": "Button  text",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "contact",
+      "type": "object",
+      "label": "Contact",
+      "required": false,
+      "fields": [
+        {
+          "name": "email",
+          "type": "email",
+          "label": "Email",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "disqus",
+      "type": "object",
+      "label": "Disqus",
+      "required": false,
+      "fields": [
+        {
+          "name": "enable",
+          "type": "boolean",
+          "label": "Enable",
+          "required": false,
+          "default": true
+        },
+        {
+          "name": "disqusShortname",
+          "type": "text",
+          "label": "Disqus Shortname",
+          "required": false
+        }
+      ]
+    }
+  ]
+}

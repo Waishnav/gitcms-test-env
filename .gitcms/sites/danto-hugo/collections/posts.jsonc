@@ -4,18 +4,19 @@
   "file_extension": ".md",
   "filename_pattern": "",
   "collection_type": "flat",
+  "section_page": "_index",
   "frontmatter_schema": [
     {
       "name": "title",
       "type": "title",
       "label": "Title",
-      "required": false
+      "required": true
     },
     {
       "name": "description",
       "type": "richtext",
       "label": "Description",
-      "required": false
+      "required": true
     },
     {
       "name": "date",
@@ -30,7 +31,10 @@
       "label": "Authors",
       "required": false,
       "options": [
-        "kaiya"
+        "livia",
+        "justin",
+        "kaiya",
+        "admin"
       ],
       "allowCustom": true,
       "color": "blue"
@@ -42,12 +46,22 @@
       "required": false
     },
     {
+      "name": "video_embed",
+      "type": "url",
+      "label": "Video embed",
+      "required": false
+    },
+    {
       "name": "tags",
       "type": "multiselect",
       "label": "Tags",
       "required": false,
       "options": [
-        "people"
+        "business",
+        "food",
+        "lifestyle",
+        "shopping",
+        "sport"
       ],
       "allowCustom": true,
       "color": "blue"
