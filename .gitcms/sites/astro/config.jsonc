@@ -26,10 +26,6 @@
   "ssg_framework": "astro",
   "frontmatter_format": "yaml",
   "publishing_mode": "editorial_workflow",
-  "brand_terms": [
-    "Astro",
-    "server islands"
-  ],
   "collections": [
     "blog",
     "case-studies",
