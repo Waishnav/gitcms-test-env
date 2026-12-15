@@ -30,7 +30,6 @@
     "Astro",
     "server islands"
   ],
-  "require_approval": true,
   "collections": [
     "blog",
     "case-studies",
