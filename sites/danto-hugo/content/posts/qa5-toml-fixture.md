@@ -10,7 +10,7 @@ name = "QA"
 role = "tester"
 +++
 
-Intro paragraph with a reference link [the docs][docs-ref] and a reference image&#x20;
+Intro paragraph with a reference link [the docs][docs-ref] and a reference image  adsf
 
 ![logo][logo-img]
 
