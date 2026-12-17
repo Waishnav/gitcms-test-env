@@ -18,8 +18,13 @@ Intro paragraph with a reference link [the docs][docs-ref] and a reference image
 
 Second paragraph is one line and ends the intro section. QA5
 
-Plain soft wrap paragraph
-on two source lines.
+Plain soft wrap paragraph on two source lines.
+
+​
+
+​
+
+sup nerds
 
 [docs-ref]: https://pinggy.io/docs
 [logo-img]: /images/logo.png "Logo title"
