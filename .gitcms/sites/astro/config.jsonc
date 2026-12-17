@@ -24,16 +24,20 @@
     ]
   },
   "ssg_framework": "astro",
-  "docs_framework": "starlight",
   "frontmatter_format": "yaml",
+  "sitemap_url": "https://astro.build/sitemap-index.xml",
   "publishing_mode": "editorial_workflow",
   "collections": [
     "blog",
-    "casestudies",
+    "case-studies",
     "pages",
-    "agencies",
     "quotes",
-    "careers",
-    "partials"
+    "agencies",
+    "partials",
+    "careers"
+  ],
+  "singletons": [
+    "authors",
+    "promos"
   ]
 }

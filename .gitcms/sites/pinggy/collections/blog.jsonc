@@ -1,17 +1,16 @@
 {
   "label": "Blog",
-  "description": "",
   "git_path": "/content/blog/",
   "file_extension": ".md",
   "filename_pattern": "",
   "collection_type": "grouped",
-  "route": "/blog/{path}/",
+  "section_page": "_index",
   "frontmatter_schema": [
     {
       "name": "title",
       "type": "title",
       "label": "Title",
-      "required": false
+      "required": true
     },
     {
       "name": "description",
@@ -20,11 +19,29 @@
       "required": false
     },
     {
+      "name": "heading",
+      "type": "text",
+      "label": "Heading",
+      "required": false
+    },
+    {
       "name": "date",
       "type": "datetime",
       "label": "Date",
       "required": false,
       "withTime": true
+    },
+    {
+      "name": "slug",
+      "type": "text",
+      "label": "Slug",
+      "required": false
+    },
+    {
+      "name": "sort",
+      "type": "text",
+      "label": "Sort",
+      "required": false
     },
     {
       "name": "lastmod",
@@ -41,14 +58,195 @@
       "default": false
     },
     {
+      "name": "canonical",
+      "type": "url",
+      "label": "Canonical",
+      "required": false
+    },
+    {
+      "name": "publishdate",
+      "type": "datetime",
+      "label": "Publishdate",
+      "required": false
+    },
+    {
       "name": "tags",
       "type": "multiselect",
       "label": "Tags",
       "required": false,
       "options": [
-        "http",
+        "Pinggy",
+        "guide",
+        "networking",
+        "open source",
+        "self-hosted",
+        "developer tools",
+        "self-hosted AI",
+        "AI tools",
+        "remote access",
+        "AI agents",
+        "tunneling",
+        "security",
+        "local LLM",
+        "Ollama",
+        "automation",
         "troubleshooting",
-        "web development"
+        "Claude Code",
+        "Docker",
+        "localhost",
+        "privacy",
+        "AI coding agents",
+        "comparison",
+        "MCP",
+        "llm",
+        "web development",
+        "API",
+        "AI Models",
+        "DNS",
+        "http",
+        "ssh",
+        "tcp",
+        "OpenAI",
+        "cloud",
+        "cybersecurity",
+        "gaming",
+        "webhook",
+        "Apple Silicon",
+        "DevOps",
+        "GEO",
+        "Google Colab",
+        "SEO",
+        "local AI",
+        "port forwarding",
+        "rust",
+        "AI Search",
+        "AI hardware",
+        "AI security",
+        "CGNAT",
+        "ChatGPT",
+        "Cursor",
+        "Google",
+        "LLM Deployment",
+        "LLM router",
+        "Node.js",
+        "OpenRouter",
+        "RDP",
+        "VPN",
+        "Video Production",
+        "ai-agent",
+        "development",
+        "edge AI",
+        "generative AI",
+        "iot",
+        "openclaw",
+        "update",
+        "webhook testing",
+        "webhooks",
+        "AI coding tools",
+        "AI gateway",
+        "AI video generation",
+        "Anthropic",
+        "Authentication",
+        "Cloudflare",
+        "Free Hosting",
+        "GPU",
+        "LLM Hosting",
+        "LM Studio",
+        "Model Context Protocol",
+        "Open WebUI",
+        "Python",
+        "SSL errors",
+        "ai",
+        "discord",
+        "incident",
+        "minecraft",
+        "n8n",
+        "on-device AI",
+        "open source AI",
+        "outage",
+        "peer-to-peer",
+        "raspberry pi",
+        "startups",
+        "supply chain security",
+        "text to speech",
+        "voice cloning",
+        "workflow automation",
+        "127.0.0.1",
+        "AI App",
+        "AI Deployment",
+        "AI Image Generation"
+      ],
+      "allowCustom": true,
+      "color": "blue"
+    },
+    {
+      "name": "toc",
+      "type": "boolean",
+      "label": "Toc",
+      "required": false,
+      "default": true
+    },
+    {
+      "name": "cascade",
+      "type": "list",
+      "label": "Cascade",
+      "required": false,
+      "fields": [
+        {
+          "name": "target",
+          "type": "object",
+          "label": "Target",
+          "required": false,
+          "fields": [
+            {
+              "name": "kind",
+              "type": "text",
+              "label": "Kind",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "outputs",
+          "type": "multiselect",
+          "label": "Outputs",
+          "required": false,
+          "options": [
+            "AMP",
+            "HTML"
+          ],
+          "allowCustom": true,
+          "color": "blue"
+        }
+      ]
+    },
+    {
+      "name": "categories",
+      "type": "multiselect",
+      "label": "Categories",
+      "required": false,
+      "options": [
+        "Technology",
+        "AI Tools",
+        "AI",
+        "Development",
+        "Self-Hosting",
+        "Developer Tools",
+        "Security",
+        "Networking",
+        "Open Source",
+        "Hardware",
+        "APIs",
+        "Automation",
+        "Business",
+        "Comparison",
+        "DevOps",
+        "Edge AI",
+        "Gaming",
+        "Infrastructure",
+        "Machine Learning",
+        "SEO",
+        "Startups"
       ],
       "allowCustom": true,
       "color": "blue"
@@ -57,6 +255,12 @@
       "name": "og_image",
       "type": "image",
       "label": "Og image",
+      "required": false
+    },
+    {
+      "name": "eyebrow",
+      "type": "text",
+      "label": "Eyebrow",
       "required": false
     },
     {
@@ -71,8 +275,30 @@
       "label": "Outputs",
       "required": false,
       "options": [
-        "HTML",
-        "AMP"
+        "AMP",
+        "HTML"
+      ],
+      "allowCustom": true,
+      "color": "blue"
+    },
+    {
+      "name": "aliases",
+      "type": "multiselect",
+      "label": "Aliases",
+      "required": false,
+      "options": [
+        "/blog/best_playit_gg_alternatives_in_2025",
+        "/blog/best_playit_gg_alternatives_in_2025/",
+        "/blog/best_self_hosted_apps_in_2025",
+        "/blog/best_self_hosted_apps_in_2025/",
+        "/blog/new",
+        "/blog/new/",
+        "/blog/top_5_best_self_hosted_vpns_2025",
+        "/blog/top_5_best_self_hosted_vpns_2025/",
+        "/blog/top_5_local_llm_tools_and_models_2025",
+        "/blog/top_5_local_llm_tools_and_models_2025/",
+        "/blog/top_5_n8n_alternatives_in_2025",
+        "/blog/top_5_n8n_alternatives_in_2025/"
       ],
       "allowCustom": true,
       "color": "blue"
