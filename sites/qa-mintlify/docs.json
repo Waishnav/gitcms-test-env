@@ -15,14 +15,14 @@
           {
             "group": "Essentials",
             "pages": [
+              "essentials/settings",
               "essentials/markdown",
               "essentials/code",
               {
                 "group": "Media",
                 "icon": "image",
                 "pages": ["essentials/images"]
-              },
-              "essentials/settings"
+              }
             ]
           }
         ]
