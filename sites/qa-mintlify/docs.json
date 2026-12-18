@@ -9,7 +9,7 @@
         "tab": "Guides",
         "groups": [
           {
-            "group": "Get started",
+            "group": "Start here",
             "pages": ["quickstart", "index", "development"]
           },
           {
