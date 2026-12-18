@@ -13,7 +13,7 @@
             "pages": ["index", "quickstart", "development"]
           },
           {
-            "group": "Essentials",
+            "group": "Essentials & syntax",
             "pages": [
               "essentials/settings",
               "essentials/markdown",
