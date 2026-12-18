@@ -21,7 +21,8 @@
                 "group": "Media",
                 "icon": "image",
                 "pages": ["essentials/images"]
-              }
+              },
+              "essentials/settings"
             ]
           }
         ]
