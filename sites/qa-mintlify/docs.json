@@ -10,7 +10,7 @@
         "groups": [
           {
             "group": "Start here",
-            "pages": ["quickstart", "index", "development"]
+            "pages": ["quickstart", "index", "development", "qa-new-page"]
           },
           {
             "group": "Essentials & syntax",
