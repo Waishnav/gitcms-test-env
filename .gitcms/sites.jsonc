@@ -66,6 +66,12 @@
       "display_name": "QA Blume",
       "website_url": "https://qa-blume.example",
       "root_path": "sites/qa-blume"
+    },
+    {
+      "key": "qa-mintlify",
+      "display_name": "QA Mintlify",
+      "website_url": "https://qa-mintlify.example",
+      "root_path": "sites/qa-mintlify"
     }
   ]
 }

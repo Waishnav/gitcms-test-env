@@ -1,0 +1,39 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "QA Mintlify",
+  "colors": { "primary": "#16A34A", "light": "#07C983", "dark": "#15803D" },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Guides",
+        "groups": [
+          {
+            "group": "Get started",
+            "pages": ["index", "quickstart", "development"]
+          },
+          {
+            "group": "Essentials",
+            "pages": [
+              "essentials/markdown",
+              "essentials/code",
+              {
+                "group": "Media",
+                "icon": "image",
+                "pages": ["essentials/images"]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API reference",
+        "groups": [
+          { "group": "API", "pages": ["api-reference/introduction"] }
+        ]
+      },
+      { "tab": "Blog", "href": "https://example.com/blog" }
+    ]
+  },
+  "footer": { "socials": { "github": "https://github.com/example" } }
+}
