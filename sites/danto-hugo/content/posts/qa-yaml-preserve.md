@@ -1,10 +1,8 @@
 ---
 # keep this comment
-title: 'Single quoted title'
-description: 'Updated description only'
-tags: [alpha, beta]
+title: 'After PUT'
+description: 'Testing unknown field retention'
 custom_unknown: {nested: true}
-date: 2026-12-01
 ---
 
-Body untouched.
+New body.
