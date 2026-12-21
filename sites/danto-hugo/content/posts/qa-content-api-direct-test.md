@@ -5,7 +5,7 @@ date: "2026-12-21"
 tags:
   - qa
   - api
-featured: false
+  - patched
 ---
 
 ## Hello from Content API v1
