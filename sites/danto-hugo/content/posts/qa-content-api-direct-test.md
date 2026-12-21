@@ -1,13 +1,7 @@
 ---
-title: QA Content API Direct Test
-description: Testing direct publish create, patch, put, delete.
+title: QA Content API Replaced
+description: Replaced via PUT.
 date: "2026-12-21"
-tags:
-  - qa
-  - api
-  - patched
 ---
 
-## Hello from Content API v1
-
-Initial body.
+Replaced body.
