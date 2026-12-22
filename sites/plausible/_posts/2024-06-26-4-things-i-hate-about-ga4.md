@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 4 things I hate about GA4
+title: Five things "I" dislike about GA4
 description: Google Analytics 4 is rapidly evolving in features, but failing in
   these core areas.
 slug: things-i-hate-about-GA4
@@ -9,7 +9,7 @@ author: hricha-shandily
 image: /uploads/ga4-dashboard.png
 image-alt: 4 things I hate about GA4
 ---
-Navigating a Google Analytics account gives me tiny shots of anxiety. The sentiment is always: "Why is GA4 so bad?" It makes me think “What if I do something wrong?”, “What if I end up changing a setting?” or “How do I apply a metric to this report now?”. 
+Opening a Google Analytics account makes me **nervous** every time. 
 
 The sheer number of features and customizations available are too much to take. You are either an expert in using GA4 or you are not. There’s no in between. 
 
