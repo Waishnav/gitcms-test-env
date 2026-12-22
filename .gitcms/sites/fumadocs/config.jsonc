@@ -29,11 +29,12 @@
   "components": {
     "presets": [
       "fumadocs",
-      "github-alerts"
+      "fumadocs-admonitions"
     ]
   },
   "collections": [
     "docs",
-    "blog"
+    "blog",
+    "gitcms-qa"
   ]
 }

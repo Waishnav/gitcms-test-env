@@ -9,7 +9,7 @@
       "name": "title",
       "type": "title",
       "label": "Title",
-      "required": false
+      "required": true
     },
     {
       "name": "layout",
@@ -21,7 +21,7 @@
       "name": "date",
       "type": "datetime",
       "label": "Date",
-      "required": false,
+      "required": true,
       "withTime": true
     }
   ]

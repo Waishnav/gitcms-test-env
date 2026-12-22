@@ -9,7 +9,7 @@
         "references": {
           "write": {
             "mode": "root_relative",
-            "base_path": "/"
+            "base_path": "/img"
           },
           "allow_default_library_fallback": true
         },
@@ -18,13 +18,14 @@
         },
         "driver": "git",
         "storage": {
-          "root_path": "public"
+          "root_path": "static/img"
         }
       }
     ]
   },
   "ssg_framework": "docusaurus",
   "frontmatter_format": "yaml",
+  "sitemap_url": "https://docusaurus.io/sitemap.xml",
   "publishing_mode": "editorial_workflow",
   "collections": [
     "docs",

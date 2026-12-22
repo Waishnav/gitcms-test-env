@@ -1,0 +1,27 @@
+{
+  "label": "Pages",
+  "git_path": "/content/",
+  "file_extension": ".md",
+  "filename_pattern": "",
+  "collection_type": "flat",
+  "frontmatter_schema": [
+    {
+      "name": "title",
+      "type": "title",
+      "label": "Title",
+      "required": true
+    },
+    {
+      "name": "layout",
+      "type": "text",
+      "label": "Layout",
+      "required": false
+    },
+    {
+      "name": "image",
+      "type": "image",
+      "label": "Image",
+      "required": false
+    }
+  ]
+}

@@ -9,31 +9,31 @@
       "name": "title",
       "type": "title",
       "label": "Title",
-      "required": false
+      "required": true
     },
     {
       "name": "description",
       "type": "richtext",
       "label": "Description",
-      "required": false
+      "required": true
     },
     {
       "name": "hero_heading",
       "type": "text",
       "label": "Hero heading",
-      "required": false
+      "required": true
     },
     {
       "name": "hero_subheading",
       "type": "text",
       "label": "Hero subheading",
-      "required": false
+      "required": true
     },
     {
       "name": "date",
       "type": "datetime",
       "label": "Date",
-      "required": false
+      "required": true
     },
     {
       "name": "draft",

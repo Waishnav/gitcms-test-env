@@ -1,5 +1,5 @@
 {
-  "label": "Posts",
+  "label": "Blog",
   "git_path": "/_posts/",
   "file_extension": ".md",
   "filename_pattern": "",
@@ -9,24 +9,56 @@
       "name": "title",
       "type": "title",
       "label": "Title",
-      "required": false
+      "required": true
     },
     {
       "name": "layout",
       "type": "text",
       "label": "Layout",
+      "required": true
+    },
+    {
+      "name": "description",
+      "type": "richtext",
+      "label": "Description",
+      "required": false
+    },
+    {
+      "name": "slug",
+      "type": "text",
+      "label": "Slug",
       "required": false
     },
     {
       "name": "date",
       "type": "datetime",
       "label": "Date",
-      "required": false
+      "required": true,
+      "withTime": true
     },
     {
       "name": "author",
       "type": "text",
       "label": "Author",
+      "required": true
+    },
+    {
+      "name": "last_modified_at",
+      "type": "datetime",
+      "label": "Last modified at",
+      "required": false,
+      "withTime": true
+    },
+    {
+      "name": "image",
+      "type": "image",
+      "label": "Image",
+      "required": false
+    },
+    {
+      "name": "image-alt",
+      "type": "text",
+      "label": "Image alt",
       "required": false
     }
   ]

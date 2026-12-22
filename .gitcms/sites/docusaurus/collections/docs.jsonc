@@ -1,6 +1,5 @@
 {
   "label": "Docs",
-  "description": "",
   "git_path": "/docs/",
   "file_extension": ".md",
   "filename_pattern": "",
@@ -10,6 +9,12 @@
       "name": "title",
       "type": "title",
       "label": "Title",
+      "required": true
+    },
+    {
+      "name": "format",
+      "type": "text",
+      "label": "Format",
       "required": false
     }
   ]

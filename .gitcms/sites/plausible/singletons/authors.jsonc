@@ -1,0 +1,19 @@
+{
+  "label": "Authors",
+  "file": "_data/authors.yml",
+  "kind": "map",
+  "fields": [
+    {
+      "name": "name",
+      "type": "title",
+      "label": "Name",
+      "required": true
+    },
+    {
+      "name": "twitter",
+      "type": "text",
+      "label": "Twitter",
+      "required": true
+    }
+  ]
+}

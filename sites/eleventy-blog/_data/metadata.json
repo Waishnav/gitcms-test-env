@@ -1,0 +1,9 @@
+{
+  "title": "Field Notes",
+  "url": "https://eleventy-blog.example.com",
+  "language": "en",
+  "description": "A small synthetic blog used to test GitCMS with folder entries.",
+  "author": {
+    "name": "Field Notes team"
+  }
+}

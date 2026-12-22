@@ -9,7 +9,7 @@
       "name": "seo",
       "type": "object",
       "label": "Seo",
-      "required": false,
+      "required": true,
       "fields": [
         {
           "name": "title",
@@ -49,6 +49,12 @@
       "name": "pageLayout",
       "type": "text",
       "label": "Page Layout",
+      "required": false
+    },
+    {
+      "name": "updated_date",
+      "type": "datetime",
+      "label": "Updated date",
       "required": false
     },
     {
