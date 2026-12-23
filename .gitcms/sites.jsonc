@@ -4,7 +4,7 @@
     {
       "key": "astro",
       "display_name": "Astro",
-      "website_url": "https://localhost:4176",
+      "website_url": "https://astro.build",
       "root_path": "sites/astro"
     },
     {
