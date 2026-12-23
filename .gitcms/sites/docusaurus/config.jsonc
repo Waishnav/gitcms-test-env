@@ -25,6 +25,7 @@
   },
   "ssg_framework": "docusaurus",
   "frontmatter_format": "yaml",
+  "sitemap_url": "https://docusaurus.io/sitemap.xml",
   "publishing_mode": "editorial_workflow",
   "collections": [
     "docs",

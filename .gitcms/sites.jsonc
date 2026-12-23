@@ -4,19 +4,19 @@
     {
       "key": "astro",
       "display_name": "Astro",
-      "website_url": "https://astro.build",
+      "website_url": "https://localhost:4176",
       "root_path": "sites/astro"
     },
     {
       "key": "danto-hugo",
       "display_name": "Danto Hugo",
-      "website_url": "https://gohugo.org",
+      "website_url": "http://gohugo.io/",
       "root_path": "sites/danto-hugo"
     },
     {
       "key": "docusaurus",
       "display_name": "Docusaurus",
-      "website_url": "https://docusaurus.com",
+      "website_url": "https://docusaurus.io/",
       "root_path": "sites/docusaurus"
     },
     {
@@ -60,6 +60,12 @@
       "display_name": "Starlight",
       "website_url": "https://starlight.astro.build",
       "root_path": "sites/starlight"
+    },
+    {
+      "key": "qa-blume",
+      "display_name": "QA Blume",
+      "website_url": "https://qa-blume.example",
+      "root_path": "sites/qa-blume"
     }
   ]
 }

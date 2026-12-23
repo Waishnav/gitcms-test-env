@@ -7,4 +7,4 @@ url: https://twitter.com/t3dotgg/status/1437195415439360003
 published: 2021-09-12
 ---
 
-Rebuilt my blog with Astro out of curiosity… holy @%&?!
+Rebuilt my blog with Astro out of pure curiosity… holy @%&?!

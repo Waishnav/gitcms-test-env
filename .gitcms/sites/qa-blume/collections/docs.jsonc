@@ -1,0 +1,30 @@
+{
+  "label": "Docs",
+  "git_path": "/docs/",
+  "file_extension": ".mdx",
+  "filename_pattern": "",
+  "collection_type": "grouped",
+  "section_page": "index",
+  "frontmatter_schema": [
+    {
+      "name": "title",
+      "type": "title",
+      "label": "Title",
+      "required": false
+    },
+    {
+      "name": "description",
+      "type": "richtext",
+      "label": "Description",
+      "required": false
+    },
+    {
+      "name": "mode",
+      "type": "select",
+      "label": "Mode",
+      "required": false,
+      "options": ["default", "wide", "center", "custom", "frame"],
+      "allowCustom": false
+    }
+  ]
+}
