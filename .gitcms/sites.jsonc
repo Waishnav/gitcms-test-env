@@ -4,7 +4,7 @@
     {
       "key": "astro",
       "display_name": "Astro",
-      "website_url": "http://127.0.0.1.nip.io:4174",
+      "website_url": "https://localhost:4176",
       "root_path": "sites/astro"
     },
     {
